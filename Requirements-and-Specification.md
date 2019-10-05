@@ -4,7 +4,7 @@ always link old Requirements and Specification at the bottom!
 # 2019/10/5 version 1.0
 ***
 ## Project Abstract
-This service aims to personalize the aesthetic experience on eating, to group people with similar preferences based on the personalized experience and to provide services that are more optimized for each user. Using the food pictures and brief information provided by the user, the service analyzes reviews of the food and categorizes the individual food tastes. Based on refined information, our service can recommend appropriate restaurants for individuals when eating new food or reordering the food they ate, also can order all ingredients at once with appropriate recipe when cooking on their own. In addition, considering the interaction between different users, the service analyzes the reviews and preferences of people with similar tastes when recommending restaurants / recipes, and provides a service that gives the user a feeling of being more 'personalized' recommendations.
+This service aims to personalize the aesthetic experience on eating, to group people with similar preferences based on the personalized experience and to provide services that are more optimized for each user. Using the food pictures and brief information provided by the user, the service analyzes reviews of the food and categorizes the individual food tastes. Based on the data, our service can recommend appropriate restaurants for individuals when they eat new food or reorder the food they ate. They can order all ingredients at once with appropriate recipe when they're cooking on their own. In addition, considering the interaction between different users, the service analyzes the reviews and preferences of people with similar tastes when recommending restaurants / recipes, and provides a service that gives the user a feeling of being more 'personalized' recommendations.
 ***
 
 ## Customer
@@ -15,7 +15,7 @@ The act of eating food is related to human host, so everyone can be a user. Howe
 
 Its competitors in the market include Naver Map and Mango Plate.
 ### Naver Map
-> Naver Map is a location-based system that provides a platform to share ratings and one-line reviews of various locations based on users' current locations. The biggest problem with Naver Map-tasting restaurant search is that the restaurants are not classified by menu or price range, and are arranged completely independent of individual preferences. Our web service can provide differentiated service from Naver guidance by classifying restaurants in various ways, including large sections of food, price range, food that we liked, and stores that we didn't eat, and reflecting individual preferences.
+> Naver Map is a location-based system that provides a platform to share ratings and one-line reviews of various locations based on users' current locations. The biggest problem with Naver Map-tasting restaurant search is that the restaurants are not classified by menu or price range, and are arranged completely independent of individual preferences. Our web service can provide differentiated service from Naver Map by classifying restaurants in various ways, including large sections of food, price range, food that we liked, and stores that we didn't eat, and reflecting individual preferences.
 ### Mango Plate  
 > Mango Plate is a platform that can leave restaurant reviews and comments. We have many things in common, such as service and account management, and restaurant grade inquiry. However, it is not known whether each of the mango plates has a similar or different taste to me. In addition, Mango Plate differ in that the service itself lists the user's ratings around a particular store, whereas the service we will provide lists the store’s user's ratings based on user, so we can provide more optimized information to individuals.  
 
@@ -200,6 +200,13 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Acceptance test:
    * If user click the helps button, the first one of pictures appears. User can flip through the pictures. (If we make how to use by pictures)
    * If user click the helps button, the playable video appears. (If we make by video)
+
+### Future Iterations(Expectation)
+##### Sprint 2 - Design and Planning
+##### Sprint 3 - covers User Story #1, #3, #9, #11 (Basic web structure implementation)
+##### Sprint 4 - covers User Story #7, #8, #10 (Recommendation feature)
+##### Sprint 5 - covers User Story #2, #4, #5, #6 (Linking SNS and advanced web structure)
+##### Sprint 6 - Wrap Up
 
 ***
 ## User Interface Requirements
