@@ -13,5 +13,4 @@ always link old Requirements and Specification at the bottom!
 ## User Interface Requirements
 ***
 ## Revision History
-* Rev. 1.00. 2018-10-05
-** initial version
+* Rev. 1.00. 2019-10-05* initial version
