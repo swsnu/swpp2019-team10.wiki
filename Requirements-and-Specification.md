@@ -22,6 +22,185 @@ Its competitors in the market include Naver Map and Mango Plate.
 Those two competitors share the blind spot that users cannot feel the utility in leaving their experience. Even if they post comments on Naver Map or Mango Plate, the platforms do not provide services tailored to those reviews. In addition, posting, sorting and analyzing their records, like professional blogs and reviewers, is a hassle, which makes a big difference in that it automatically handles those tasks and allows users to benefit from their immediate use of the service.
 ***
 ## User Stories
+#### `User Story #1 - Sign Up` <br/>
+> #### As a person who wants to try using our service, <br/>
+> #### I want to try the new food SNS service. <br/>
+> #### So that I can share my food experience. <br/>
+* Trigger: User click register button on login page.
+* Preconditions: User is in login page.
+* Scenario:
+   1. User clicks register button.
+   2. User inputs their account information.
+   3. Authentication email will be sent to user’s email.
+   4. User writes down authentication code, and press submit button.
+   5. New account is created, and user is logged in with that account in main page.
+* Exception: Account management system is down.
+* Acceptance test:
+   * If user enters all information and try authentication, email should be sent to given user’s email.
+   * If user successfully filled out form and write correct authentication code, and press submit button, new account should be added to DB, user should be redirected to main page with logged in status.
+
+#### `User Story #2 - SNS Connection` <br/>
+> #### As a person who want to try our services with his old friends, <br/>
+> #### I want to share my experience with friends I know in other SNS. <br/>
+> #### So that I can keep sharing experience with other friends in new service. <br/>
+* Trigger: User click “with SNS” on register option.
+* Preconditions: User is in the sign up page.
+* Scenario:
+   1. User click button to sign up with SNS websites (Facebook, Instagram, Google, etc.)
+   2. User will sign up in those websites.
+   3. User will be redirected to our service’s homepage after being authenticated.
+* Exception: Those outer websites don’t send proper data.
+* Acceptance test:
+   * If user successfully logged-in and our service got authentication info from those websites, user should be redirected to their main page.
+   * If user can’t sign up through other services, user should be redirected back to sign up page.
+
+#### `User Story #3 - Create New Review` <br/>
+> #### As a person who has unique taste in food, <br/>
+> #### I want to submit my reviews. <br/>
+> #### So that I can get more believable recommendation about food or restaurants. <br/>
+* Trigger: User click “Add review button”.
+* Preconditions: User is in the main page.
+* Scenario:
+   1. User click “Add review button”.
+   2. In add review page, user must add menu name, photos, and reviews.
+   3. User can add location.
+   4. If user click “Submit”, then review is added, in the backend, user’s taste in food is analyzed based on these reviews.
+* Exception: User didn’t add name of the restaurant, menu name, location, and reviews.
+* Acceptance test:
+   * If user didn’t add name of the restaurant, menu name, location, and reviews, alert message should pop.
+   * If everything is submitted, then web goes back to review list page, and posted review should be shown.
+
+#### `User Story #4 - Create New Review using SNS` <br/>
+> #### As a person who want to store their own food pictures in SNS in our service, <br/>
+> #### I want to keep my food pictures in SNS on our service too. <br/>
+> #### So that I can get all pictures accumulated in one place. <br/>
+* Trigger: User click “Upload”.
+* Preconditions: User is in the main page.
+* Scenario:
+   1. User click button to upload their pictures.
+   2. User will choose one of the options. 2) from SNS.
+   3. SNS website will provide share option. Our service will get info from it.
+   4. User inputs information of picture, and possibly a comment.
+   5. User press submit button.
+   6. User will be redirected to main, new food review will be shown there.
+* Exception: SNS website doesn’t respond
+* Acceptance test:
+   * If SNS connection is failed, user will be notified with error message, and redirected back to main page.
+   * If user complete form and press submit, website should show new review on main page.
+
+#### `User Story #5 - See Food Reviews in Calendar` <br/>
+> #### As a person who want to look my list of meals, <br/>
+> #### I want to arrange my food record in calendar. <br/>
+> #### So that I can control my diet. <br/>
+* Trigger: User click “Calendar tab” in the main page.
+* Precondition: User is in the main page
+* Scenario:
+   1. User click “Calendar tab”
+   2. User can click the date
+   3. User can see all the meal information at selected day.
+* Exception:
+* Acceptance test:
+   * If user have recorded at selected day, the food list is shown.
+   * If user have not recorded any article at selected day, then nothing is shown.
+
+#### `User Story #6 - See Food Reviews in Map` <br/>
+> #### As a person who tries to eat lunch in a strange place, <br/>
+> #### I want to get some recommended restaurant. <br/>
+> #### So that I can eat food at a restaurant that sells my favorite food. <br/>
+* Trigger: User click “Location tab” in the main page.
+* Precondition: User is in the main page.
+* Scenario:
+   1. User click “Location tab”.
+   2. User can see the buttons on the map where point the restaurant he/she has visited.
+   3. User can see where he/she is now using GPS.
+* Exception: The GPS system does not work.
+* Acceptance test:
+   * If user click the button, the more information about that restaurant is shown.
+   * If user move the map, the restaurants in that location is shown.
+
+#### `User Story #7 - Recommendation before Deciding Specific Menu` <br/>
+> #### As a person who think a lot about what to eat, <br/>
+> #### I want to get a recommendation about menu. <br/>
+> #### So that I can decide what I want to eat. <br/>
+* Trigger: User click “Type tab”.
+* Precondition: User is in the main page.
+* Scenario:
+   1. User click “Type tab”.
+   2. Web service recommend menu based on user reviews.
+   3. User can filter by type of food such as Korean, Western, Japanese, etc.
+   4. If user clicks one menu, user can see recipe or restaurant which menu is cooked.
+* Exception: User didn’t post review of anything or posted very few reviews.
+* Acceptance test:
+   * If user click “Type menu”, menu recommendation should be shown.
+   * The recommendation should both consider user’s and friend’s review and other’s review. (in case of Exception)
+
+#### `User Story #8 - Recommendation of Recipe with Ordering System` <br/>
+> #### As a person who doesn’t want to move a lot, <br/>
+> #### I want to find a recipe and buy ingredients at once. <br/>
+> #### So that I can reduce my energy to find ingredients and shop. <br/>
+* Trigger: User click “Food Article”.
+* Precondition: User is in the main page.
+* Scenario:	
+   1. User click “Food Article”.
+   2. User click “show recipe”.
+   3. recipes are shown.
+   4. user can choose recipe. 
+   5. If user clicks “buys ingredients”, then all ingredients are ordered.
+* Exception: User goes back to home page.
+* Acceptance test:
+   * If user click “show recipe”, then list of recipes should be shown.
+   * If user click “buy ingredients”, then all the ingredient should be ordered.
+
+#### `User Story #9 - Add New Friend` <br/>
+> #### As a people who have similar taste in food, <br/>
+> #### We want to add each other as a friend. <br/>
+> #### So that we can see each other’s review and get more believable recommendation. <br/>
+* Trigger: User click “Add friends tab”.
+* Precondition: User is in the main page.
+* Scenario:
+   1. User click “Add friend tab”.
+   2. User can search friend’s username.
+   3. (Maybe) Web Service can recommend friends, by analyzing user taste in food.
+   4. If user click “Add friend” button, then friend is added.
+   5. If user go back to my page, list of friends is renewed.
+   6. User can see friends review, and web service can recommend restaurant and menu based on friends review too.
+* Exception: User go back to main page not adding any friends.
+* Acceptance test:
+   * If user goes back to main page not adding any friends, then nothing should be changed in main page.
+   * If user add friends, in list of friends, added friend’s name must be shown.
+   * Check back-end whether friend’s reviews are well analyzed too.
+
+#### `User Story #10 - Recommendation at Friend's Main Page` <br/>
+> #### As a person who is tempted to try the food on friend’s feed, <br/>
+> #### I want to try the food my friend ate in some restaurant nearby. <br/>
+> #### So that I can enjoy having food experience my friend had. <br/>
+* Trigger: User click image on food article detail page.
+* Preconditions: User is in friend’s food article page.
+* Scenario:
+   1. User click food image.
+   2. User click restaurant listing button.
+   3. Website provides restaurant recommendation.
+   4. User choose one of the restaurants.
+   5. User will be given restaurant’s information.
+* Exception: There’s no relevant restaurant available.
+* Acceptance test:
+   * If user click “restaurants”, user will be given list of restaurants serving the food, and in a certain distance the user set.
+   * If user click one of the restaurants in the list, user should be given detailed information to reach restaurant.
+
+#### `User Story #11 - Helps` <br/>
+> #### As a person who started to use our service, <br/>
+> #### I want to know how to use our web page. <br/>
+> #### So that I can enjoy the service. <br/>
+* Trigger: User click “Helps button” in the my-page.
+* Precondition: User is logged-in, User is in the my-page.
+* Scenario:
+   1. User click “Helps button”
+   2. User can see how to use our service composed by pictures or video.
+* Exception: 
+* Acceptance test:
+   * If user click the helps button, the first one of pictures appears. User can flip through the pictures. (If we make how to use by pictures)
+   * If user click the helps button, the playable video appears. (If we make by video)
+
 ***
 ## User Interface Requirements
 <img src="https://user-images.githubusercontent.com/32262002/66249512-ae1c7f00-e76f-11e9-9a7a-b957e45b2249.png" width=500></img>
