@@ -12,7 +12,7 @@
 ***
 # Implementation Plan
 | Page | Feature | Difficulty | Sprints | Assignee | Challenges |
-|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
+|:--------|:--------|:--------|:--------|:--------|:--------|
 | Sign up | sign up | 0.5 | 3 | | |
 | Login | log in | 0.5 | 3 | | |
 | Login | log in with sns | 4 | 4 | | SNS link |
