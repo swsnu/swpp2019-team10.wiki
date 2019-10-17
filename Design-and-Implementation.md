@@ -1,17 +1,17 @@
-# System Architecture
+## System Architecture
 ![image](https://user-images.githubusercontent.com/54742258/67041690-28ca9e80-f161-11e9-9af0-429e18b98743.png)
 ***
-# Model
+## Model
 ***
-# View
+## View
 ***
-# Controller
+## Controller
 ***
-# Implementation Details
-## Frontend design
-## Backend design
+## Implementation Details
+### Frontend design
+### Backend design
 ***
-# Implementation Plan
+## Implementation Plan
 | Page | Feature | Difficulty | Sprints | Assignee | Challenges |
 |:--------|:--------|:--------|:--------|:--------|:--------|
 | Sign up | sign up | 0.5 | 3 | | |
@@ -31,4 +31,13 @@
 | Friends | show friends' main | 1.5 | 3 | | |
 | CSS | | 3 | 5 | | |
 ***
-# Testing Plan
+## Testing Plan
+We have very tight schedule of each sprint of project. Saving time is very important. Therefore, we will use BDD(Behavior-Driven-Design) rather than TDD(Test-Driven-Design) because TDD tends to take more time than BDD. Because TDD tends to reduce more bugs than BDD, we will be careful when writing code to reduce bugs.	
+We will make our code coverage up to 80%.	
+### Unit test	
+* React, Redux	
+  * Jest: Javascript test framework. Jest have intuitive grammar and good mock module such as `jest.fn` and `jest.spyOn`. Especially, we can explain about test using `describe` and `it` statement which makes code legibility better.	
+* Django	
+  * python.unittest: python test framework. python.unittest have intuitive grammar. django.test package will also help us.	
+### Functional test	
+### Integration test
