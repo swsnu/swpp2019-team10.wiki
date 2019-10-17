@@ -37,5 +37,6 @@ We will make our code coverage up to 80%.
 * React, Redux
   * Jest: Javascript test framework. Jest have intuitive grammar and good mock module such as `jest.fn` and `jest.spyOn`. Especially, we can explain about test using `describe` and `it` statement which makes code legibility better.
 * Django
+  * python.unittest: python test framework. python.unittest have intuitive grammar. django.test package will also help us.
 ### Functional test
 ### Integration test
