@@ -31,5 +31,11 @@
 | CSS | | 3 | 5 | | |
 ***
 ## Testing Plan
+We have very tight schedule of each sprint of project. Saving time is very important. Therefore, we will use BDD(Behavior-Driven-Design) rather than TDD(Test-Driven-Design) because TDD tends to take more time than BDD. Because TDD tends to reduce more bugs than BDD, we will be careful when writing code to reduce bugs.
+We will make our code coverage up to 80%.
 ### Unit test
-### 
+* React, Redux
+We will use Jest to test each unit of React, Redux. 
+* Django
+### Functional test
+### Integration test
