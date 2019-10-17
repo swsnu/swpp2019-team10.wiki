@@ -1,16 +1,16 @@
-# System Architecture
+## System Architecture
 ***
-# Model
+## Model
 ***
-# View
+## View
 ***
-# Controller
+## Controller
 ***
-# Implementation Details
-## Frontend design
-## Backend design
+## Implementation Details
+### Frontend design
+### Backend design
 ***
-# Implementation Plan
+## Implementation Plan
 | Page | Feature | Difficulty | Sprints | Assignee | Challenges |
 |:--------|:--------|:--------|:--------|:--------|:--------|
 | Sign up | sign up | 0.5 | 3 | | |
@@ -30,4 +30,6 @@
 | Friends | show friends' main | 1.5 | 3 | | |
 | CSS | | 3 | 5 | | |
 ***
-# Testing Plan
+## Testing Plan
+### Unit test
+### 
