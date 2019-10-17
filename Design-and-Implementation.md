@@ -4,6 +4,7 @@
 ## Model
 ***
 ## View
+![](file:///Users/pilryungcha/Downloads/1.%20Log%20in,%20Sign%20up,%20My%20Page,%20and%20Main-1.png)
 ***
 ## Controller
 ***
