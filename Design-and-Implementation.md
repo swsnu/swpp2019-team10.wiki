@@ -35,7 +35,7 @@ We have very tight schedule of each sprint of project. Saving time is very impor
 We will make our code coverage up to 80%.
 ### Unit test
 * React, Redux
-We will use Jest to test each unit of React, Redux. 
+  * We will use Jest to test each unit of React, Redux.
 * Django
 ### Functional test
 ### Integration test
