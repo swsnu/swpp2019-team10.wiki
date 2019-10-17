@@ -6,7 +6,7 @@
 ***
 # Controller
 ***
-# Implementation Deatils
+# Implementation Details
 ## Frontend design
 ## Backend design
 ***
