@@ -1,9 +1,17 @@
 ## System Architecture
 ![image](https://user-images.githubusercontent.com/54742258/67041690-28ca9e80-f161-11e9-9af0-429e18b98743.png)
+
 Our project consists of frontend and backend, and it will depend on external services for some features. Page view will be implemented with React, along with Redux for shared actions and states among components. Backend will be built using Django, with model being MySQL. Kakao Map and ML services will be used to provide and support some of our services.
 ***
 ## Model
-***
+<p align="center">
+<img src="https://user-images.githubusercontent.com/32262002/67068534-59d4be80-f1b5-11e9-954a-e41476f7d11a.png" width="75%">
+</img>
+</p>
+
+This is a schema diagram based on Django. Each rectangle stands for one Django model and each pair of variable name and type in the model stands for field. The first one of those pairs is primary key of that model.
+
+The location field will be referenced by https://github.com/caioariede/django-location-field. Our restaurant and review model will contain this field. The json field will be referenced by https://django-mysql.readthedocs.io/en/latest/model_fields/json_field.html. Our user model will contain this for saving the taste of each user.
 ## View
 ![1  Log in, Sign up, My Page, and Main-1](https://user-images.githubusercontent.com/43871098/67055504-51fc2680-f183-11e9-8054-ab9ae1476875.png)
 ![2  Review Upload, Edit, Detail, and Recommendation System-1](https://user-images.githubusercontent.com/43871098/67055518-604a4280-f183-11e9-869a-418687630f33.png)
@@ -34,7 +42,12 @@ Our project consists of frontend and backend, and it will depend on external ser
 
 ***
 ## Controller
-***
+<p align="center">
+<img src="https://user-images.githubusercontent.com/32262002/67068535-59d4be80-f1b5-11e9-9052-502c318e8863.png" width="50%">
+</img>
+</p>
+
+This is a diagram of controller. All GET actions get data from corresponding models. On the contrary, other actions(POST, PUT, DELETE) send data to corresponding models. We will transfer data in JSON form.
 ## Implementation Details
 ### Frontend design
 ### Backend design
