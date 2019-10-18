@@ -35,6 +35,17 @@ The location field will be referenced by https://github.com/caioariede/django-lo
     * Go to `/main` page
 #### 2. Sign up page(`/sign_up`)
 #### 3. Main page(`/main`)(#3, #5, #6, #7, #8)
+* Users can see their reviews in various ways
+  * Calendar(#5)
+    * If user clicks calendar tab, user can see reviews in calendar
+    * If user clicks specific date...
+      * user can see reviews he/she wrote at specific date
+  * Location(#6)
+    * If user clicks location tab, user can see locations of every restaurant which he/she wrote review about
+    * If user clicks specific location of restaurant...
+      * user can see all reviews of specific he/she wrote
+  * Menu Type(#7)
+  * Menu(#8)
 #### 4. User Info page(`/user_info`)
 ***
 ## Controller
