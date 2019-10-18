@@ -34,12 +34,9 @@ The location field will be referenced by https://github.com/caioariede/django-lo
   * else...
     * Go to `/main` page
 #### 2. Sign up page(`/sign_up`)
+
 #### 3. Main page(`/main`)
 #### 4. User Info page(`/user_info`)
-#### 5. Calendar page(`/main/calendar`)
-#### 6. Location page(`/main/location`)
-#### 7. Menu Type page(`/main/type`)
-
 ***
 ## Controller
 <p align="center">
