@@ -34,6 +34,19 @@ The location field will be referenced by https://github.com/caioariede/django-lo
   * else...
     * Go to `/main` page
 #### 2. Sign up page(`/sign_up`)
+* User can register new account
+  * ID, password, password confirmation, phone number, nickname are essential inputs
+  * email, gender, age, profile image are optional inputs
+* Web pops up affairs when typing a field
+* When user click Back button...
+  * Go to `/login` page again
+* When user click Submit button...
+  * If essential inputs are not empty and every inputs meet the conditions...
+    * Create new account
+    * Go to `/main` page
+  * Else...
+    * Alert the problem('some mandatory inputs are empty', 'password and password confirmation are not equal', etc.)
+    * Stay in `/sign_up` page
 #### 3. Main page(`/main`)(#3, #5, #6, #7, #8)
 * Users can see their reviews in various ways
   * Default(#3)
@@ -47,8 +60,25 @@ The location field will be referenced by https://github.com/caioariede/django-lo
     * If user clicks specific location of restaurant...
       * user can see all reviews of specific he/she wrote
   * Menu Type(#7)
+    * If user clicks type tab, user can see list of menu type, such as Chinese food and Korean food
+    * If user clicks specific type of menu, user can see list of menus corresponding to its type
+    * If user clicks specific menu, then user can see his/her reviews of that specific menu
   * Menu(#8)
+    * If user clicks menu tab, user can see list of menu in the order of preference(based on his/her reviews)
+    * If user clicks specific menu, then user can see his/her reviews of that specific menu
 #### 4. User Info page(`/user_info`)
+* User can see his/her information
+* When user click Back button...
+  * Go to `/main` page
+* When user click Submit button...
+  * If more than one input are changed...
+    * Check the conditions
+      * If all inputs meet the condition, then edit user info
+      * Else, alert and stay in `/user_info` page
+    * Go to `/main` page
+  * Else...
+    * Alert that no input have been changed
+    * Stay in `/user_info` page
 ***
 ## Controller
 <p align="center">
