@@ -15,7 +15,7 @@ The location field will be referenced by https://github.com/caioariede/django-lo
 ## View
 ![1  Log in, Sign up, My Page, and Main-1](https://user-images.githubusercontent.com/43871098/67055504-51fc2680-f183-11e9-8054-ab9ae1476875.png)
 ![2  Review Upload, Edit, Detail, and Recommendation System-1](https://user-images.githubusercontent.com/43871098/67055518-604a4280-f183-11e9-869a-418687630f33.png)
-![3  Adding Friend, and Friend's main-1](https://user-images.githubusercontent.com/43871098/67055626-d6e74000-f183-11e9-8975-509ef646dff7.png)
+![3  Adding Friend, and Friend's main-1](https://user-images.githubusercontent.com/43871098/67055626-d6e74000-f183-11e9-8975-509ef646dff7.png) 
 #### 1. Login page(`/login`)
 * User can login and go to main page
 * User should put correct ID and password to log in
@@ -34,8 +34,7 @@ The location field will be referenced by https://github.com/caioariede/django-lo
   * else...
     * Go to `/main` page
 #### 2. Sign up page(`/sign_up`)
-
-#### 3. Main page(`/main`)
+#### 3. Main page(`/main`)(#3, #5, #6, #7, #8)
 #### 4. User Info page(`/user_info`)
 ***
 ## Controller
