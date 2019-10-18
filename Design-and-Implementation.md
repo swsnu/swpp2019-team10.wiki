@@ -133,7 +133,6 @@ Every unit in our service will be tested by following tools
   * Jest: Javascript test framework. Jest have intuitive grammar and good mock module such as `jest.fn` and `jest.spyOn`. Especially, we can explain about test using `describe` and `it` statement which makes code legibility better.	
 * Django	
   * python.unittest: python test framework. We chose python.unittest because it has intuitive grammar, so it is easy to write a test with less bugs. django.test package will also help us.
-Especially, we should test recommendation system more meticulously not to have bugs, because our recommendation system is expected to have several apis, so the bugs will be harder to fix if we find it later.
 ### Functional test
 ### Integration test
 * All user stories should be covered.
