@@ -66,6 +66,20 @@ The location field will be referenced by https://github.com/caioariede/django-lo
   * Menu(#8)
     * If user clicks menu tab, user can see list of menu in the order of preference(based on his/her reviews)
     * If user clicks specific menu, then user can see his/her reviews of that specific menu
+  * When user click See Review button…
+    * Go to /main/:id page
+  * Friends’ list is shown
+  * User can enter friend’s name on Search text field
+  * When user click Friend’s profile button…
+    * Go to /profile/:id page
+  * When user click Search button…
+    * Friends’ list is replaced by result of search query (#13-1)
+  * User search result (#13-1) 
+    * In user list, user’s profile picture and brief information and Add Friend button is shown
+  * When user click Add Friend…
+    * That user is added as friend
+    * Add Friend button is removed
+    * Friends’ list is shown again including new friends (#13-2)
 #### 4. User Info page(`/user_info`)
 * User can see his/her information
 * When user click Back button...
