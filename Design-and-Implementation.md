@@ -16,7 +16,7 @@ The location field will be referenced by https://github.com/caioariede/django-lo
 ![1  Log in, Sign up, My Page, and Main-1](https://user-images.githubusercontent.com/43871098/67055504-51fc2680-f183-11e9-8054-ab9ae1476875.png)
 ![2  Review Upload, Edit, Detail, and Recommendation System-1](https://user-images.githubusercontent.com/43871098/67055518-604a4280-f183-11e9-869a-418687630f33.png)
 ![3  Adding Friend, and Friend's main-1](https://user-images.githubusercontent.com/43871098/67055626-d6e74000-f183-11e9-8975-509ef646dff7.png) 
-#### 1. Login page(`/login`)
+#### 1. Login page(/login)
 * User can login and go to main page
 * User should put correct ID and password to log in
 * When user click Login button...
@@ -33,7 +33,7 @@ The location field will be referenced by https://github.com/caioariede/django-lo
     * Web service automatically make the user's account
   * else...
     * Go to `/main` page
-#### 2. Sign up page(`/sign_up`)
+#### 2. Sign up page(/sign_up)
 * User can register new account
   * ID, password, password confirmation, phone number, nickname are essential inputs
   * email, gender, age, profile image are optional inputs
@@ -47,7 +47,7 @@ The location field will be referenced by https://github.com/caioariede/django-lo
   * Else...
     * Alert the problem('some mandatory inputs are empty', 'password and password confirmation are not equal', etc.)
     * Stay in `/sign_up` page
-#### 3. Main page(`/main`)(#3, #5, #6, #7, #8, #10)
+#### 3. Main page(/main)(#3, #5, #6, #7, #8, #10)
 * Users can see their reviews in various ways
   * Default(#3)
     * User can see his/her reviews in most recent order
@@ -66,21 +66,21 @@ The location field will be referenced by https://github.com/caioariede/django-lo
   * Menu(#8)
     * If user clicks menu tab, user can see list of menu in the order of preference(based on his/her reviews)
     * If user clicks specific menu, then user can see his/her reviews of that specific menu
-  * When user click See Review button…
-    * Go to /main/:id page
-  * Friends’ list is shown
-  * User can enter friend’s name on Search text field
-  * When user click Friend’s profile button…
-    * Go to /profile/:id page
-  * When user click Search button…
-    * Friends’ list is replaced by result of search query (#13-1)
-  * User search result (#13-1) 
-    * In user list, user’s profile picture and brief information and Add Friend button is shown
-  * When user click Add Friend…
-    * That user is added as friend
-    * Add Friend button is removed
-    * Friends’ list is shown again including new friends (#13-2)
-#### 4. User Info page(`/user_info`)
+* When user click See Review button…
+  * Go to /main/:id page
+* Friends’ list is shown
+* User can enter friend’s name on Search text field
+* When user click Friend’s profile button…
+  * Go to /profile/:id page
+* When user click Search button…
+  * Friends’ list is replaced by result of search query (#13-1)
+* User search result (#13-1) 
+  * In user list, user’s profile picture and brief information and Add Friend button is shown
+* When user click Add Friend…
+  * That user is added as friend
+  * Add Friend button is removed
+  * Friends’ list is shown again including new friends (#13-2)
+#### 4. User Info page(/user_info)
 * User can see his/her information
 * When user click Back button...
   * Go to `/main` page
