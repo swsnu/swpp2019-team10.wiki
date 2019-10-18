@@ -36,6 +36,8 @@ The location field will be referenced by https://github.com/caioariede/django-lo
 #### 2. Sign up page(`/sign_up`)
 #### 3. Main page(`/main`)(#3, #5, #6, #7, #8)
 * Users can see their reviews in various ways
+  * Default(#3)
+    * User can see his/her reviews in most recent order
   * Calendar(#5)
     * If user clicks calendar tab, user can see reviews in calendar
     * If user clicks specific date...
