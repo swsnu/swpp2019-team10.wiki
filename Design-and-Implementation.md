@@ -126,12 +126,14 @@ This is Django API for our application.
 | CSS | | 3 | 5 | | |
 ***
 ## Testing Plan
-We have very tight schedule of each sprint of project. Saving time is very important. Therefore, we will use BDD(Behavior-Driven-Design) rather than TDD(Test-Driven-Design) because TDD tends to take more time than BDD. Because TDD tends to reduce more bugs than BDD, we will be careful when writing code to reduce bugs.	
-We will make our code coverage up to 80%.	
-### Unit test	
+We have very tight schedule of each sprint of project. Saving time is very important. Therefore, we decided to use BDD(Behavior-Driven-Design) rather than TDD(Test-Driven-Design) because TDD tends to take more time than BDD. Because TDD tends to reduce more bugs than BDD, we will be careful when writing code to to offset such shortcomings. We will make our code coverage up to 80%.	
+### Unit test
+Every unit in our service will be tested by following tools
 * React, Redux	
   * Jest: Javascript test framework. Jest have intuitive grammar and good mock module such as `jest.fn` and `jest.spyOn`. Especially, we can explain about test using `describe` and `it` statement which makes code legibility better.	
 * Django	
-  * python.unittest: python test framework. python.unittest have intuitive grammar. django.test package will also help us.	
-### Functional test	
+  * python.unittest: python test framework. We chose python.unittest because it has intuitive grammar, so it is easy to write a test with less bugs. django.test package will also help us.
+Especially, we should test recommendation system more meticulously not to have bugs, because our recommendation system is expected to have several apis, so the bugs will be harder to fix if we find it later.
+### Functional test
 ### Integration test
+* All user stories should be covered.
