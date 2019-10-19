@@ -199,7 +199,7 @@ Every unit in our service will be tested by following tools
 * React, Redux	
   * Jest: Javascript test framework. Jest have intuitive grammar and good mock module such as `jest.fn` and `jest.spyOn`. Especially, we can explain about test using `describe` and `it` statement which makes code legibility better.	
 * Django	
-  * python.unittest: python test framework. We chose python.unittest because it has intuitive grammar, so it is easy to write a test with less bugs. django.test package will also help us.
+  * python.unittest: python test framework. We chose python.unittest because it has intuitive grammar, so it is easy to write a test without bugs. django.test package will also help us.
 ### Functional test
 * Frontend will be tested using jest and enzyme. Each feature will be tested based on user story scenario. Mock  will be used to replicate interaction with backend.
 * For backend functional testing, api requests will be simulated based on each scenario. We  will use python and django's built-in test library to test our django backend. Client and models will be  mocked using feature of django test.
