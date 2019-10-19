@@ -182,13 +182,13 @@ This is Django API for our application.
 | Main | load calendar | 1.5 | 3 | 차병희(frontend) | |
 | Main | load location | 2 | 3 | 최지혁(frontend), 남재호(backend) | Kakao map api |
 | Main | load filtered with type | 1.5 | 3 | 차병희(frontend) | |
-| Main | add friend show friends | 1.5 | 3 | 최지혁(frontend) ,남재호(backend) | |
+| Main | add friend show friends | 1.5 | 4 | 강태호(frontend) ,차병희(backend) | |
 | User Info | account setting | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
 | User Info | show helps | 0.1 | 4 | 남재호(frontend) | |
 | Upload | add review | 1 | 3 | 차병희(frontend), 남재호(backend) | |
 | Review | show review detail | 1 | 3 | 최지혁(frontend), 강태호(backend) | |
 | Recommendation | do recommend | 5 | 3, 4 | 차병희, 최지혁, 강태호, 남재호 | Recommendation algorithm |
-| Recommendation | show recommendations | 1.5 | 3, 4 | 차병희, 최지혁 | |
+| Recommendation | show recommendations | 1.5 | 3, 4 | 강태호, 남재호 | |
 | Friends | show friends' main | 1.5 | 4 | 강태호(frontend), 차병희(backend) | |
 | CSS | | 3 | 5 | | |
 ***
