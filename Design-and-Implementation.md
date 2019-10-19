@@ -175,21 +175,21 @@ This is Django API for our application.
 ## Implementation Plan
 | Page | Feature | Difficulty | Sprints | Assignee | Challenges |
 |:--------|:--------|:--------|:--------|:--------|:--------|
-| Sign up | sign up | 0.5 | 3 | | |
-| Login | log in | 0.5 | 3 | | |
-| Login | log in with sns | 4 | 4 | | SNS link |
-| Main | load review_list | 1 | 3 | | |
-| Main | load calendar | 1.5 | 3 | | |
-| Main | load location | 2 | 3 | | Kakao map api |
-| Main | load filtered with type | 1.5 | 3 | | |
-| Main | add friend show friends | 1.5 | 3 | | |
-| User Info | account setting | 0.5 | 3 | | |
-| User Info | show helps | 0.1 | 3 | | |
-| Upload | add review | 1 | 3 | | |
-| Review | show review detail | 1 | 3 | | |
-| Recommendation | do recommend | 5 | 4 | | Recommendation algorithm |
-| Recommendation | show recommendations | 1.5 | 4 | | |
-| Friends | show friends' main | 1.5 | 3 | | |
+| Sign up | sign up | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
+| Login | log in | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
+| Login | log in with sns | 4 | 4 | 남재호(frontend), 최지혁(backend) | SNS link |
+| Main | load review_list | 1 | 3 | 차병희(frontend), 남재호(backend) | |
+| Main | load calendar | 1.5 | 3 | 차병희(frontend) | |
+| Main | load location | 2 | 3 | 최지혁(frontend), 남재호(backend) | Kakao map api |
+| Main | load filtered with type | 1.5 | 3 | 차병희(frontend) | |
+| Main | add friend show friends | 1.5 | 3 | 최지혁(frontend) ,남재호(backend) | |
+| User Info | account setting | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
+| User Info | show helps | 0.1 | 4 | 남재호(frontend) | |
+| Upload | add review | 1 | 3 | 차병희(frontend), 남재호(backend) | |
+| Review | show review detail | 1 | 3 | 최지혁(frontend), 강태호(backend) | |
+| Recommendation | do recommend | 5 | 3, 4 | 차병희, 최지혁, 강태호, 남재호 | Recommendation algorithm |
+| Recommendation | show recommendations | 1.5 | 3, 4 | 차병희, 최지혁 | |
+| Friends | show friends' main | 1.5 | 4 | 강태호(frontend), 차병희(backend) | |
 | CSS | | 3 | 5 | | |
 ***
 ## Testing Plan
@@ -205,3 +205,6 @@ Every unit in our service will be tested by following tools
 * For backend functional testing, api requests will be simulated based on each scenario. We  will use python and django's built-in test library to test our django backend. Client and models will be  mocked using feature of django test.
 ### Integration test
 * All user stories should be covered. We will use travis CI for integration test, without human intervention
+## Revision History
+* Rev. 1.00. 2019-10-19
+  * [initial version](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation)
