@@ -193,7 +193,7 @@ This is Django API for our application.
 | CSS | | 3 | 5 | | |
 ***
 ## Testing Plan
-We have very tight schedule of each sprint of project. Saving time is very important. Therefore, we decided to use BDD(Behavior-Driven-Design) rather than TDD(Test-Driven-Design) because TDD tends to take more time than BDD. Because TDD tends to reduce more bugs than BDD, we will be careful when writing code to to offset such shortcomings. We will make our code coverage up to 80%.	
+We have very tight schedule of each sprint of project. Saving time is very important. Therefore, we decided to use BDD(Behavior-Driven-Design) rather than TDD(Test-Driven-Design) because TDD tends to take more time than BDD. Because TDD tends to reduce more bugs than BDD, we will be careful when writing code to offset such shortcomings. We will make our code coverage up to 80%.	
 ### Unit test
 Every unit in our service will be tested by following tools
 * React, Redux	
