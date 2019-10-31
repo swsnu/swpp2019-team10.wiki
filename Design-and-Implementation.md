@@ -162,6 +162,7 @@ This is Django API for our application.
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | User | ``` api/sign_up/ ``` | X | Create new user | X | X |
+| | ``` api/sign_up/:profile_id/image/ ``` | X | Add profile image | X | X |
 | | ``` api/sign_in/ ``` | X | Log in | X | X |
 | | ``` api/sign_out/ ``` | Log out | X | X | X |
 | | ``` api/user/ ``` | Get user info | X | Edit user info | X |
@@ -176,6 +177,9 @@ This is Django API for our application.
 #### User
 ``` api/sign_up/ ```
 - POST : require dict {"username":string, "password":string, "phone_number":string, "age":int, "gender":string}
+
+``` api/sign_up/:profile_id/image/ ```
+- POST : require multipart/form-data "profile_pic":file
 
 ``` api/sign_in/ ```
 - POST : require dict {"username":string, "password":string}
