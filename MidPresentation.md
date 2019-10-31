@@ -10,9 +10,6 @@
     - Review feature
          - Review list
               - main list page
-              - main calendar page
-              - main location page
-              - main type page
          - Review upload
          - Review detail
     - Friend feature
