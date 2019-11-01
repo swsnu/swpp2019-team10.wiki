@@ -170,6 +170,7 @@ This is Django API for our application.
 | | ``` api/friend/:friend_id/ ``` | Get specified friend | X | X | Delete specified friend |
 | Review | ``` api/review/ ``` | Get review list | Create new review | X | X |
 | | ``` api/review/:review_id/ ``` | Get specified review | X | Edit specified review | Delete specified review |
+| | ``` api/review/:review_id/image/ ``` | X | Add review image | X | X |
 |  | ``` api/friend/:friend_id/review/ ``` | Get friend's review list | X | X | X |
 | | ``` api/friend/:friend_id/review/:review_id/ ``` | Get friend's specified review | X | X | X |
 | Restaurant | ``` api/restaurant/ ``` | Get restaurant recommendation list | X | X | X |
@@ -199,6 +200,23 @@ This is Django API for our application.
 - GET : return dict {"username":string, "phone_number":string, "age":int, "gender":string, "profile_pic":path of image, "number_of_reviews":int, "number_of_friends":int}
 - DELETE : require {} 
 
+``` api/review/ ```
+- POST : require json `{"restaurant_name": string, "menu_name": string, "content": string, "rating": float}`, return json `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "rating": float, "date": string}`
+- GET : return json list: each element: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "image": url, "rating": float, "date": string}`
+
+``` api/review/:review_id/ ```
+- GET : return json response `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "image": url, "rating": float, "date": string}`
+- PUT : require json `{"restaurant_name": string, "menu_name": string, "content": string, "rating": float}`
+return `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "rating": float, "date": string}`
+
+``` api/review/:review_id/image/ ```
+- POST : require multipart/form-data "image":file, return `{"id": id, "author": id, "restaurant": id, "menu": id, "image": url, "content": string, "rating": float, "date": string}`
+
+``` api/friend/:friend_id/review/ ```
+- GET : return json list: each element: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string,  "image": url, "rating": float, "date": string}`
+
+``` api/friend/:friend_id/review/ ```
+- GET : return json response: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string,  "image": url, "rating": float, "date": string}`
 
 ## Implementation Plan
 | Page | Feature | Difficulty | Sprints | Assignee | Challenges |
