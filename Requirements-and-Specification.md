@@ -1,7 +1,7 @@
 Before Revision...
 always link old Requirements and Specification at the bottom!
 # KiWi order requirement and specification document
-# 2019/10/5 version 1.0
+# 2019/11/2 version 1.1 (remove user story #8)
 ***
 ## Project Abstract
 This service aims to personalize the aesthetic experience on eating, to group people with similar preferences based on the personalized experience and to provide services that are more optimized for each user. Using the food pictures and brief information provided by the user, the service analyzes reviews of the food and categorizes the individual food tastes. Based on the data, our service can recommend appropriate restaurants for individuals when they eat new food or reorder the food they ate. They can order all ingredients at once with appropriate recipe when they're cooking on their own. In addition, considering the interaction between different users, the service analyzes the reviews and preferences of people with similar tastes when recommending restaurants / recipes, and provides a service that gives the user a feeling of being more 'personalized' recommendations.
@@ -134,7 +134,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user click “Type menu”, menu recommendation should be shown.
    * The recommendation should both consider user’s and friend’s review and other’s review. (in case of Exception)
 
-#### `User Story #8 - Recommendation of Recipe with Ordering System` <br/>
+#### ~~`User Story #8 - Recommendation of Recipe with Ordering System`~~ <br/>
 > #### As a person who doesn’t want to move a lot, <br/>
 > #### I want to find a recipe and buy ingredients at once. <br/>
 > #### So that I can reduce my energy to find ingredients and shop. <br/>
@@ -219,3 +219,5 @@ Those two competitors share the blind spot that users cannot feel the utility in
 ## Revision History
 * Rev. 1.00. 2019-10-05
   * [initial version](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification)
+* Rev. 1.10. 2019-11-02
+  * [current version](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification)
