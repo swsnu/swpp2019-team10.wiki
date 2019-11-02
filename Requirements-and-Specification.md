@@ -218,6 +218,6 @@ Those two competitors share the blind spot that users cannot feel the utility in
 ***
 ## Revision History
 * Rev. 1.00. 2019-10-05
-  * [initial version](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification)
+  * [initial version](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification/85da591b584f566d74ce07cfcf2fef70d2705c3a)
 * Rev. 1.10. 2019-11-02
   * [current version](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification)
