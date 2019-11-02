@@ -175,7 +175,6 @@ This is Django API for our application.
 | | ``` api/friend/:friend_id/review/:review_id/ ``` | Get friend's specified review | X | X | X |
 | Restaurant | ``` api/restaurant/ ``` | Get restaurant recommendation list | X | X | X |
 
-#### User
 ``` api/sign_up/ ```
 - POST : require dict {"username":string, "password":string, "phone_number":string, "age":int, "gender":string}
 
@@ -224,15 +223,15 @@ return `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string
 | Sign up | sign up | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
 | Login | log in | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
 | Login | log in with sns | 4 | 4 | 남재호(frontend), 최지혁(backend) | SNS link |
-| Main | load review_list | 1 | 3 | 차병희(frontend), 남재호(backend) | |
-| Main | load calendar | 1.5 | 3 | 차병희(frontend) | |
-| Main | load location | 2 | 3 | 최지혁(frontend), 남재호(backend) | Kakao map api |
-| Main | load filtered with type | 1.5 | 3 | 차병희(frontend) | |
+| Main | ~~load review_list~~ | 1 | 3 | 차병희(frontend), 남재호(backend) | |
+| Main | load calendar | 1.5 | 3 -> 4 | 차병희(frontend) | |
+| Main | load location | 2 | 3 -> 4 | 최지혁(frontend), 남재호(backend) | Kakao map api |
+| Main | load filtered with type | 1.5 | 3 -> 4 | 차병희(frontend) | |
 | Main | add friend show friends | 1.5 | 4 | 강태호(frontend) ,차병희(backend) | |
 | User Info | account setting | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
 | User Info | show helps | 0.1 | 4 | 남재호(frontend) | |
-| Upload | add review | 1 | 3 | 차병희(frontend), 남재호(backend) | |
-| Review | show review detail | 1 | 3 | 최지혁(frontend), 강태호(backend) | |
+| Upload | ~~add review~~ | 1 | 3 | 차병희(frontend), 남재호(backend) | |
+| Review | ~~show review detail~~ | 1 | 3 | 최지혁(frontend), 강태호(backend) | |
 | Recommendation | do recommend | 5 | 3, 4 | 차병희, 최지혁, 강태호, 남재호 | Recommendation algorithm |
 | Recommendation | show recommendations | 1.5 | 3, 4 | 강태호, 남재호 | |
 | Friends | show friends' main | 1.5 | 4 | 강태호(frontend), 차병희(backend) | |
@@ -253,4 +252,6 @@ Every unit in our service will be tested by following tools
 * All user stories should be covered. We will use travis CI for integration test, without human intervention
 ## Revision History
 * Rev. 1.00. 2019-10-19
-  * [initial version](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation)
+  * [initial version](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation/69375c30c5de62791f0ea83967e6592db866a1c4)
+* Rev. 1.01. 2019-11-02
+  * [current version](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation)
