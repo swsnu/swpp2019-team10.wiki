@@ -217,6 +217,8 @@ return `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string
 ``` api/friend/:friend_id/review/ ```
 - GET : return json response: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string,  "image": url, "rating": float, "date": string}`
 
+Date format should be `YYYY-MM-DD` (Leading zero must be included)
+
 ## Implementation Plan
 | Page | Feature | Difficulty | Sprints | Assignee | Challenges |
 |:--------|:--------|:--------|:--------|:--------|:--------|
