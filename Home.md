@@ -2,7 +2,15 @@ Welcome to the swpp2019-team10 wiki!
 # KiWi Order Documentation
 ## 1. Proposal
 [Proposal](https://github.com/swsnu/swpp2019-team10/wiki/Proposal)
-## 2. Requirements and Specification
-[Requirements and Specification Rev-1.0](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification)
-## 3. Design and Implementation
+## 2. Sprint 1 - Requirements and Specification
+[Requirements and Specification](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification)
+## 3. Sprint 2 - Design and Implementation
 [Design and Implementation](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation)
+## 4. Sprint 3 - Reports
+[Sprint 3 Reports](https://github.com/swsnu/swpp2019-team10/wiki/Sprint-3-reports)
+## 5. Sprint 4 - Reports
+Sprint 4 Reports
+## 6. Sprint 5 - Reports
+Sprint 5 Reports
+## 7. Sprint 6 - Demo video and Poster
+Video URL and poster
