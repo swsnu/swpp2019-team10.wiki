@@ -244,21 +244,21 @@ Date format should be `YYYY-MM-DD` (Leading zero must be included)
 ## Implementation Plan
 | Page | Feature | Difficulty | Sprints | Assignee | Challenges |
 |:--------|:--------|:--------|:--------|:--------|:--------|
-| Sign up | sign up | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
-| Login | log in | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
-| Login | log in with sns | 4 | 4 | 남재호(frontend), 최지혁(backend) | SNS link |
+| Sign up | ~~sign up~~ | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
+| Login | ~~log in~~ | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
+| Login | log in with sns | 4 | 4 -> 5 | 남재호(frontend), 최지혁(backend) | SNS link |
 | Main | ~~load review_list~~ | 1 | 3 | 차병희(frontend), 남재호(backend) | |
-| Main | load calendar | 1.5 | 3 -> 4 | 차병희(frontend) | |
-| Main | load location | 2 | 3 -> 4 | 최지혁(frontend), 남재호(backend) | Kakao map api |
-| Main | load filtered with type | 1.5 | 3 -> 4 | 차병희(frontend) | |
-| Main | add friend show friends | 1.5 | 4 | 강태호(frontend) ,차병희(backend) | |
-| User Info | account setting | 0.5 | 4 | 남재호(frontend), 최지혁(backend) | |
-| User Info | show helps | 0.1 | 4 | 남재호(frontend) | |
+| Main | ~~load calendar~~ | 1.5 | 3 -> 4 | 차병희(frontend) | |
+| Main | load location | 2 | 3 -> 4 -> 5 | 최지혁(frontend), 남재호(backend) | Kakao map api |
+| Main | load filtered with type | 1.5 | 3 -> 4 -> 5 | 차병희(frontend) | |
+| Main | add friend show friends | 1.5 | 4 -> 5 | 강태호(frontend) ,차병희(backend) | |
+| User Info | account setting | 0.5 | 4 -> 5 | 남재호(frontend), 최지혁(backend) | |
+| User Info | show helps | 0.1 | 4 -> 5 | 남재호(frontend) | |
 | Upload | ~~add review~~ | 1 | 3 | 차병희(frontend), 남재호(backend) | |
 | Review | ~~show review detail~~ | 1 | 3 | 최지혁(frontend), 강태호(backend) | |
-| Recommendation | do recommend | 5 | 3, 4 | 차병희, 최지혁, 강태호, 남재호 | Recommendation algorithm |
-| Recommendation | show recommendations | 1.5 | 3, 4 | 강태호, 남재호 | |
-| Friends | show friends' main | 1.5 | 4 | 강태호(frontend), 차병희(backend) | |
+| Recommendation | do recommend | 5 | 3, 4, 5 | 차병희, 최지혁, 강태호, 남재호 | Recommendation algorithm |
+| Recommendation | show recommendations | 1.5 | 3, 4, 5 | 강태호, 남재호 | |
+| Friends | show friends' main | 1.5 | 4 -> 5 | 강태호(frontend), 차병희(backend) | |
 | CSS | | 3 | 5 | | |
 ***
 ## Testing Plan
