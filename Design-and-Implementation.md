@@ -161,11 +161,12 @@ This is Django API for our application.
 
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| User | ``` api/sign_up/ ``` | X | Create new user | X | X |
-| | ``` api/sign_up/:profile_id/image/ ``` | X | Add profile image | X | X |
-| | ``` api/sign_in/ ``` | X | Log in | X | X |
-| | ``` api/sign_out/ ``` | Log out | X | X | X |
-| | ``` api/user/ ``` | Get user info | X | Edit user info | X |
+| User | ``` api/signup/ ``` | X | Create new user | X | X |
+| | ``` api/signup_dupcheck/ ``` | X | Check if username exists | X | X |
+| | ``` api/signup/:profile_id/image/ ``` | X | Add profile image | X | X |
+| | ``` api/signin/ ``` | X | Log in | X | X |
+| | ``` api/signout/ ``` | Log out | X | X | X |
+| | ``` api/ ``` | Get user info | X | Edit user info | X |
 | | ``` api/friend/ ``` | Get friend list | Add new friend | X | X |
 | | ``` api/friend/:friend_id/ ``` | Get specified friend | X | X | Delete specified friend |
 | Review | ``` api/review/ ``` | Get review list | Create new review | X | X |
@@ -175,47 +176,68 @@ This is Django API for our application.
 | | ``` api/friend/:friend_id/review/:review_id/ ``` | Get friend's specified review | X | X | X |
 | Restaurant | ``` api/restaurant/ ``` | Get restaurant recommendation list | X | X | X |
 
-``` api/sign_up/ ```
-- POST : require dict {"username":string, "password":string, "phone_number":string, "age":int, "gender":string}
+``` api/signup/ ```
+- POST
+   * require json ``` {"username":string, "password":string, "nickname":string} ```
+   * additional json ``` {"phone_number":string, "age":int, "gender":string} ```
 
-``` api/sign_up/:profile_id/image/ ```
-- POST : require multipart/form-data "profile_pic":file
+``` api/signup_dupcheck/ ```
+- POST
+   * require json ``` {"useraname":string} ```
 
-``` api/sign_in/ ```
-- POST : require dict {"username":string, "password":string}
+``` api/signup/:profile_id/image/ ```
+- POST
+   * require multipart/form-data ``` "profile_pic":file ```
 
-``` api/sign_out/ ```
-- GET : return dict {}
+``` api/signin/ ```
+- POST
+   * require json ``` {"username":string, "password":string} ```
+
+``` api/signout/ ```
+- GET
+   * return json ``` {} ```
 
 ``` api/user/ ```
-- GET : return dict {"username":string, "phone_number":string, "age":int, "gender":string, "profile_pic":path of image, "number_of_reviews":int, "number_of_friends":int}
-- PUT : require dict {"phone_number":string, "age":int, "gender":string}
+- GET
+   * return json ``` {"username":string, "phone_number":string, "age":int, "gender":string, "profile_pic":path of image, "number_of_reviews":int, "number_of_friends":int, "nickname":string} ```
+- PUT
+   * additional json ``` {"phone_number":string, "age":int, "gender":string, "nickname":string} ```
 
 ``` api/friend/ ```
-- GET : return dict {"friends_list":username list}
-- POST : require dict {"username":string}
+- GET
+   * return json ``` {"friends_list":(friend_id:int, friend_nickname:string) list} ```
+- POST
+   * require json ``` {"id":int} ```
 
 ``` api/friend/:friend_id/ ```
-- GET : return dict {"username":string, "phone_number":string, "age":int, "gender":string, "profile_pic":path of image, "number_of_reviews":int, "number_of_friends":int}
-- DELETE : require {} 
+- GET
+   * return json ``` {"username":string, "phone_number":string, "age":int, "gender":string, "profile_pic":path of image, "number_of_reviews":int, "number_of_friends":int, "nickname":string} ```
+- DELETE
+   * require json ``` {} ```
 
 ``` api/review/ ```
-- POST : require json `{"restaurant_name": string, "menu_name": string, "content": string, "rating": float}`, return json `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "rating": float, "date": string}`
-- GET : return json list: each element: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "image": url, "rating": float, "date": string}`
+- GET
+   * return json list: each element: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "image": url, "rating": float, "date": string}`
+- POST
+   * require json `{"restaurant_name": string, "menu_name": string, "content": string, "rating": float}`
 
 ``` api/review/:review_id/ ```
-- GET : return json response `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "image": url, "rating": float, "date": string}`
-- PUT : require json `{"restaurant_name": string, "menu_name": string, "content": string, "rating": float}`
-return `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "rating": float, "date": string}`
+- GET
+   * return json response `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "image": url, "rating": float, "date": string}`
+- PUT
+   * require json `{"restaurant_name": string, "menu_name": string, "content": string, "rating": float}`
 
 ``` api/review/:review_id/image/ ```
-- POST : require multipart/form-data "image":file, return `{"id": id, "author": id, "restaurant": id, "menu": id, "image": url, "content": string, "rating": float, "date": string}`
+- POST
+   * require multipart/form-data `"image":file`
 
 ``` api/friend/:friend_id/review/ ```
-- GET : return json list: each element: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string,  "image": url, "rating": float, "date": string}`
+- GET
+   * return json list: each element: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string,  "image": url, "rating": float, "date": string}`
 
 ``` api/friend/:friend_id/review/ ```
-- GET : return json response: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string,  "image": url, "rating": float, "date": string}`
+- GET
+   * return json response: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string,  "image": url, "rating": float, "date": string}`
 
 Date format should be `YYYY-MM-DD` (Leading zero must be included)
 
@@ -256,4 +278,6 @@ Every unit in our service will be tested by following tools
 * Rev. 1.00. 2019-10-19
   * [initial version](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation/69375c30c5de62791f0ea83967e6592db866a1c4)
 * Rev. 1.01. 2019-11-02
+  * [previous version](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation/da07598ef935f1f3baa59c245544bf25b421c960)
+* Rev. 1.02. 2019-11-16
   * [current version](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation)
