@@ -249,17 +249,17 @@ Date format should be `YYYY-MM-DD` (Leading zero must be included)
 | Login | log in with sns | 4 | 4 -> 5 | 남재호(frontend), 최지혁(backend) | SNS link |
 | Main | ~~load review_list~~ | 1 | 3 | 차병희(frontend), 남재호(backend) | |
 | Main | ~~load calendar~~ | 1.5 | 3 -> 4 | 차병희(frontend) | |
-| Main | load location | 2 | 3 -> 4 -> 5 | 최지혁(frontend), 남재호(backend) | Kakao map api |
-| Main | load filtered with type | 1.5 | 3 -> 4 -> 5 | 차병희(frontend) | |
-| Main | add friend show friends | 1.5 | 4 -> 5 | 강태호(frontend) ,차병희(backend) | |
-| User Info | account setting | 0.5 | 4 -> 5 | 남재호(frontend), 최지혁(backend) | |
-| User Info | show helps | 0.1 | 4 -> 5 | 남재호(frontend) | |
+| Main | load location | 2 | 3 -> 4 -> 5, 6 | 최지혁(frontend), 남재호(backend) | Kakao map api |
+| Main | load filtered with menu | 1.5 | 3 -> 4 -> 5 -> 6 | 차병희(frontend) | |
+| Main | add friend show friends | 1.5 | 4 -> 5 -> 6 | 강태호(frontend) ,차병희(backend) | |
+| User Info | ~~account setting~~ | 0.5 | 4 -> 5 | 남재호(frontend), 최지혁(backend) | |
+| User Info | ~~show helps~~ | 0.1 | 4 -> 5 | 남재호(frontend) | |
 | Upload | ~~add review~~ | 1 | 3 | 차병희(frontend), 남재호(backend) | |
 | Review | ~~show review detail~~ | 1 | 3 | 최지혁(frontend), 강태호(backend) | |
-| Recommendation | do recommend | 5 | 3, 4, 5 | 차병희, 최지혁, 강태호, 남재호 | Recommendation algorithm |
-| Recommendation | show recommendations | 1.5 | 3, 4, 5 | 강태호, 남재호 | |
-| Friends | show friends' main | 1.5 | 4 -> 5 | 강태호(frontend), 차병희(backend) | |
-| CSS | | 3 | 5 | | |
+| Recommendation | ~~do recommend~~ | 5 | 3, 4, 5 | 차병희, 최지혁, 강태호, 남재호 | Recommendation algorithm |
+| Recommendation | show recommendations | 1.5 | 3, 4, 5, 6 | 강태호, 남재호 | |
+| Friends | show friends' main | 1.5 | 4 -> 5 -> 6 | 강태호(frontend), 차병희(backend) | |
+| CSS | | 3 | 5, 6 | | |
 ***
 ## Testing Plan
 We have very tight schedule of each sprint of project. Saving time is very important. Therefore, we decided to use BDD(Behavior-Driven-Design) rather than TDD(Test-Driven-Design) because TDD tends to take more time than BDD. Because TDD tends to reduce more bugs than BDD, we will be careful when writing code to offset such shortcomings. We will make our code coverage up to 80%.	
@@ -280,4 +280,6 @@ Every unit in our service will be tested by following tools
 * Rev. 1.01. 2019-11-02
   * [previous version](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation/da07598ef935f1f3baa59c245544bf25b421c960)
 * Rev. 1.02. 2019-11-16
+  * [previous version](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation/555c2e2f943e28289dfa914be9ceeeaed62342fd)
+* Rev. 1.03. 2019-11-30
   * [current version](https://github.com/swsnu/swpp2019-team10/wiki/Design-and-Implementation)
