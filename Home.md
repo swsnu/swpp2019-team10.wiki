@@ -9,8 +9,8 @@ Welcome to the swpp2019-team10 wiki!
 ## 4. Sprint 3 - Reports
 [Sprint 3 Reports](https://github.com/swsnu/swpp2019-team10/wiki/Sprint-3-reports)
 ## 5. Sprint 4 - Reports
-Sprint 4 Reports
+[Sprint 4 Reports](https://github.com/swsnu/swpp2019-team10/wiki/Sprint-4-reports)
 ## 6. Sprint 5 - Reports
-Sprint 5 Reports
+[Sprint 5 Reports](https://github.com/swsnu/swpp2019-team10/wiki/Sprint-5-reports)
 ## 7. Sprint 6 - Demo video and Poster
-Video URL and poster
+[Video URL and poster](https://drive.google.com/file/d/1g7fKQltQNcM8RMnwm1MbG2ACsVZ7Ssa6/view?usp=sharing)
