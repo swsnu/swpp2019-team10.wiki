@@ -13,86 +13,96 @@ This is a schema diagram based on Django. Each rectangle stands for one Django m
 
 The location field will be referenced by https://github.com/caioariede/django-location-field. Our restaurant and review model will contain this field. The json field will be referenced by https://django-mysql.readthedocs.io/en/latest/model_fields/json_field.html. Our user model will contain this for saving the taste of each user.
 ## View
-![1  Log in, Sign up, My Page, and Main-1](https://user-images.githubusercontent.com/43871098/67055504-51fc2680-f183-11e9-8054-ab9ae1476875.png)
-![2  Review Upload, Edit, Detail, and Recommendation System-1](https://user-images.githubusercontent.com/43871098/67055518-604a4280-f183-11e9-869a-418687630f33.png)
-![3  Adding Friend, and Friend's main-1](https://user-images.githubusercontent.com/43871098/67055626-d6e74000-f183-11e9-8975-509ef646dff7.png) 
-#### 1. Login page(/login)
+
+Images:
+ #1 Introduce
+ #2 Signup Modal
+ #3 Login Modal
+ #4 Main
+ #5 View Change
+ #6 Go to Friend's home
+ #7 Find Friend
+ #8 I feel hungry
+ #9 Upload a review
+ #10 Review Detail
+ #11 Review Edit
+ #12 Get a Recommendation
+ #13 Location Based Recommendation
+ #14 Location Based Recommendation Detail
+ #15 Taste Based Recommendation
+ #16 Taste Based Recommendation Detail
+
+#### 1. Introduce Page (/introduce)
+* Unauthorized user can only access this page. If user is logged in, redirect to `/main`.
+* User can read how our service will work, why he/she should use our service, what our service will offer him/her.
+ * when user clicks Login button...
+  * open `Login` Modal
+ * when user clicks Signup button...
+  * open `Signup` Modal
+ * when user clicks how/why/what tab, scroll down automatically to proper location of page. 
+
+#### 2. Signup Modal
+* User can register new account
+  * ID, password, password confirmation, nickname are essential inputs. Others are optional.
+  * When the input is invalid, popup automatically appears and notifies how the input should be.
+  * When the user submitted with duplicated username or nickname, the error message appears.
+  * When user successfully signed up, create new account and the modal closes.
+
+#### 3. Login Modal
 * User can login and go to main page
 * User should put correct ID and password to log in
 * When user click Login button...
   * if ID and password match...
     * Go to main page
   * else...
-    * Alert that ID or password is wrong
-    * Stay in `/login` page
+    * Message that indicates ID or password is wrong appears.
 * When user clicks Register button...
-  * Go to `/sign_up` page
-* When user clicks 'sign in with Google' or 'log in with facebook'...
-  * With external api pop-up...
-  * if user information is not in the server...
-    * Web service automatically make the user's account
-  * else...
-    * Go to `/main` page
-#### 2. Sign up page(/sign_up)
-* User can register new account
-  * ID, password, password confirmation, phone number, nickname are essential inputs
-  * email, gender, age, profile image are optional inputs
-* Web pops up affairs when typing a field
-* When user click Back button...
-  * Go to `/login` page again
-* When user click Submit button...
-  * If essential inputs are not empty and every inputs meet the conditions...
-    * Create new account
-    * Go to `/main` page
-  * Else...
-    * Alert the problem('some mandatory inputs are empty', 'password and password confirmation are not equal', etc.)
-    * Stay in `/sign_up` page
-#### 3. Main page(/main)(#3, #5, #6, #7, #8, #10)
-* Users can see their reviews in various ways
-  * Default(#3)
-    * User can see his/her reviews in most recent order
-  * Calendar(#5)
-    * If user clicks calendar tab, user can see reviews in calendar
+  * Opens signup modal.
+
+#### 4. Main page(/main)
+* Users can see their reviews in various ways.
+  * Default
+    * User can see his/her reviews in order of LIFO. (List in, First out)
+  * Calendar
+    * If user selects calendar view, user can see reviews in calendar
     * If user clicks specific date...
       * user can see reviews he/she wrote at specific date
-  * Location(#6)
-    * If user clicks location tab, user can see locations of every restaurant which he/she wrote review about
-    * If user clicks specific location of restaurant...
-      * user can see all reviews of specific he/she wrote
-  * Menu Type(#7)
-    * If user clicks type tab, user can see list of menu type, such as Chinese food and Korean food
-    * If user clicks specific type of menu, user can see list of menus corresponding to its type
-    * If user clicks specific menu, then user can see his/her reviews of that specific menu
-  * Menu(#8)
-    * If user clicks menu tab, user can see list of menu in the order of preference(based on his/her reviews)
-    * If user clicks specific menu, then user can see his/her reviews of that specific menu
+    * Date which doesn't consist any reviews are disabled.
+  * Location
+    * If user selects location view, user can reviews of selected area of map.
+    * If user sets specific location of search by moving the marker.
+      * user can see all reviews he/she wrote if the map covers the location of restaurant.
+  * Category
+    * If user selects category view, user can see dropdown list of category, such as Chinese food and Korean food.
+    * If user clicks specific type of category, user can see list of reviews corresponding to its type.
 * When user click See Review button…
-  * Go to /main/:id page
-* Friends’ list is shown
-* User can enter friend’s name on Search text field
-* When user click Friend’s profile button…
-  * Go to /profile/:id page
-* When user click Search button…
-  * Friends’ list is replaced by result of search query (#13-1)
-* User search result (#13-1) 
-  * In user list, user’s profile picture and brief information and Add Friend button is shown
-* When user click Add Friend…
-  * That user is added as friend
-  * Add Friend button is removed
-  * Friends’ list is shown again including new friends (#13-2)
-#### 4. User Info page(/user_info)
-* User can see his/her information
-* When user click Back button...
-  * Go to `/main` page
-* When user click Submit button...
-  * If more than one input are changed...
-    * Check the conditions
-      * If all inputs meet the condition, then edit user info
-      * Else, alert and stay in `/user_info` page
-    * Go to `/main` page
-  * Else...
-    * Alert that no input have been changed
-    * Stay in `/user_info` page
+  * Open the ReviewDetail Modal.
+
+ #5 View Select Region
+  * When user clicks the dropdown menu...
+   * User can select the view type by selecting the dropdown menu.
+
+ #6 Go to Friend's Home
+  * When user clicks the dropdown menu...
+   * List of friends appears.
+   * When user choose one of them, redirect to that user's main page.
+
+ #7 Find Friend
+  * When user search the friends
+   * Autocomplete popup appears so that the user can select the user he/she is finding.
+   * User can add friends by clicking 'Add' button.
+   * When no user is found, notifty it.
+
+ #8 I Feel Hungry Modal
+ #9 FormReview Modal
+ #10 ReviewDetail Modal
+ #11 Review Edit Modal
+ #12 Recommendation Modal
+ #13 Recommendation Location Modal
+ #14 Recommendation Location Detail Modal
+ #15 Recommendation Taste Modal
+ #16 Recommendation Taste Detail Modal
+
 #### 5. Upload page(/main/upload) (#9)
 * User can upload new review
 * Food Image, Food Name, Rating are essential inputs
