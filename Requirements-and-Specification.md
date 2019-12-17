@@ -1,7 +1,7 @@
 Before Revision...
 always link old Requirements and Specification at the bottom!
 # KiWi order requirement and specification document
-# 2019/11/2 version 1.1 (remove user story #8)
+# 2019/12/17 version 2.00
 ***
 ## Project Abstract
 This service aims to personalize the tasteful experience on eating, and to provide services that are more optimized for each user. Using the food pictures and brief information provided by the user, the service analyzes reviews of the food and categorizes the individual food tastes. Based on the data, our service can recommend appropriate restaurants for individuals when they eat new food or reorder the food they ate. In addition, considering the interaction between different users, the service analyzes the reviews and preferences of people with similar tastes when recommending restaurants, and provides a service that gives the user a feeling of being more 'personalized' recommendations.
