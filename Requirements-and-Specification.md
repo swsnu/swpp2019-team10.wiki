@@ -211,12 +211,11 @@ Those two competitors share the blind spot that users cannot feel the utility in
 
 ***
 ## User Interface Requirements
-<img src="https://user-images.githubusercontent.com/46083459/70978706-99efe900-20f3-11ea-916c-1113232e11c2.png" width=400></img>
+<img src="https://user-images.githubusercontent.com/46083459/70979276-b9d3dc80-20f4-11ea-9208-659a1a8a4778.png"></img>
 ***
 ## Revision History
 * Rev. 1.00. 2019-10-05
   * [initial version](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification/85da591b584f566d74ce07cfcf2fef70d2705c3a)
-* Rev. 1.10. 2019-11-02
-  * https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification)
-* Rev. 2.00. 2019-12-17
-  * [current version](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification/3c04232bdd72185bc24546fbdf89f7f465f1c08e)
+* [Rev. 1.10. 2019-11-02](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification/3c04232bdd72185bc24546fbdf89f7f465f1c08e)
+* Rev. 2.00. 2019-12-17 Modified UI Layouts.
+  * [current version](https://github.com/swsnu/swpp2019-team10/wiki/Requirements-and-Specification)
