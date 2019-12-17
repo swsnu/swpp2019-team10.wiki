@@ -257,7 +257,7 @@ Diagram below represents frontend components, actions, and their relationships.
 
 ### Backend design
 This is Django API for our application.
-<img src="https://user-images.githubusercontent.com/46083459/70987850-0bd02e80-2104-11ea-981c-3570e854e568.png"> </img>
+<img src="https://user-images.githubusercontent.com/46083459/71002955-a2601800-2123-11ea-8b71-edadce50ee0e.png"> </img>
 arrow between RestaurantReview and ReviewPreview should point ReviewPreview
 * Signup
  description
