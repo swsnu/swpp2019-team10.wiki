@@ -193,7 +193,7 @@ This is Django API for our application.
 
 ``` api/signup_dupcheck/ ```
 - POST
-   * require json ``` {"useraname":string} ```
+   * require json ``` {"username":string, "nickname": string} ```
 
 ``` api/signup/:profile_id/image/ ```
 - POST
@@ -209,7 +209,7 @@ This is Django API for our application.
 
 ``` api/user/ ```
 - GET
-   * return json ``` {"username":string, "phone_number":string, "age":int, "gender":string, "profile_pic":path of image, "number_of_reviews":int, "number_of_friends":int, "nickname":string} ```
+   * return json ``` {"username":string, "phone_number":string, "age":int, "gender":string, "profile_pic":path of image, "number_of_reviews":int, "number_of_friends":int, "nickname":string, "taste": dict} ```
 - PUT
    * additional json ``` {"phone_number":string, "age":int, "gender":string, "nickname":string} ```
 
@@ -221,7 +221,7 @@ This is Django API for our application.
 
 ``` api/friend/:friend_id/ ```
 - GET
-   * return json ``` {"username":string, "phone_number":string, "age":int, "gender":string, "profile_pic":path of image, "number_of_reviews":int, "number_of_friends":int, "nickname":string} ```
+   * return json ``` {"username":string, "phone_number":string, "age":int, "gender":string, "number_of_reviews":int, "number_of_friends":int, "nickname":string} ```
 - DELETE
    * require json ``` {} ```
 
