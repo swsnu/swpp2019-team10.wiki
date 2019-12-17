@@ -146,10 +146,18 @@ Images:
   * Recommendation modal is opened
   * review id is passed to Recommendation modal
 #### 12 Recommendation Modal
+* User can select between recommendation by location or recommendation by taste
+* Consist of Recommendation Location Modal trigger button and Recommendation Taste Modal trigger button
+* When user click Back button…
+  * Recommendation Modal is closed
+* When user click Recommendation by Location button…
+  * Recommendation Location Modal is opened
+* When user click Recommendation by Taste button...
+  * Recommendation Taste Modal is opened
 #### 13 Recommendation Location Modal
-#### 14 Recommendation Location Detail Modal
-#### 15 Recommendation Taste Modal
-#### 16 Recommendation Taste Detail Modal
+
+#### 14 Recommendation Taste Modal
+#### 15 Restaurant Review Modal
 
 #### 5. ~~Upload page(/main/upload) (#9)~~
 * User can upload new review
