@@ -291,8 +291,8 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * lat: latitude of user location
     * lng: longitude of user location
   * functions
-    * onGetAll(lat, lng): get a taste based recommendation list on specific category
-    * onGetIFH(lat, lng): get a taste based recommendation list on any category
+    * onGetAll(lat, lng): Dispatch Action GET_RECOMS_TST. Get a taste based recommendation list on specific category, and store them to reducer.
+    * onGetIFH(lat, lng): Dispatch Action GET_RECOMS_IFH. Get a taste based recommendation list on any category, and store them to reducer.
     * getGeoLocation(): get a location of the user
     * recomHandler(): called when recom-tst-button is pushed, get a recommendation list
 * RecommendationLocation
@@ -305,7 +305,7 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * lat: latitude of user location
     * lng: longitude of user location
   * functions
-    * onGetAll(lat, lng): get a location based recommendation list on specific category
+    * onGetAll(lat, lng): Dispatch Action GET_RECOMS_LOC. Get a location based recommendation list on specific category, and store them to reducer.
     * getGeoLocation(): get a location of the user
     * recomHandler(): called when recom-loc-button is pushed, get a recommendation list
 * ReviewDetail
