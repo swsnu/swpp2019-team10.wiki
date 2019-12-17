@@ -211,11 +211,11 @@ Those two competitors share the blind spot that users cannot feel the utility in
 
 ***
 ## User Interface Requirements
-<img src="https://user-images.githubusercontent.com/32262002/66249512-ae1c7f00-e76f-11e9-9a7a-b957e45b2249.png" width=500></img>
-<img src="https://user-images.githubusercontent.com/32262002/66249519-bf658b80-e76f-11e9-8553-174b34e073b3.png" width=500></img>
-<img src="https://user-images.githubusercontent.com/32262002/66249526-c5f40300-e76f-11e9-808c-70346634423e.png" width=500></img>
-<img src="https://user-images.githubusercontent.com/32262002/66249528-c7bdc680-e76f-11e9-812f-6dc36d81d9ac.png" width=500></img>
-<img src="https://user-images.githubusercontent.com/32262002/66249529-c8eef380-e76f-11e9-8006-a3fd7dd249a1.png" width=500></img>
+ ### Introduce Page
+
+<img src="https://user-images.githubusercontent.com/46083459/70972435-bc2f3a00-20e6-11ea-8498-89ca4cd9a763.png" width=400></img>
+<img src="https://user-images.githubusercontent.com/46083459/70972435-bc2f3a00-20e6-11ea-8498-89ca4cd9a763.png" width=400></img>
+<img src="https://user-images.githubusercontent.com/46083459/70972435-bc2f3a00-20e6-11ea-8498-89ca4cd9a763.png" width=400></img>
 ***
 ## Revision History
 * Rev. 1.00. 2019-10-05
