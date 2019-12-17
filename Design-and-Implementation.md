@@ -291,8 +291,8 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * lat: latitude of user location
     * lng: longitude of user location
   * functions
-    * onGetAll(lat, lng): Dispatch Action GET_RECOMS_TST. Get a taste based recommendation list on specific category, and store them to reducer.
-    * onGetIFH(lat, lng): Dispatch Action GET_RECOMS_IFH. Get a taste based recommendation list on any category, and store them to reducer.
+    * onGetAll(lat, lng): Dispatch Action GET_RECOMS_TST. Get a taste based recommendation list on specific category, and store them through reducer.
+    * onGetIFH(lat, lng): Dispatch Action GET_RECOMS_IFH. Get a taste based recommendation list on any category, and store them through reducer.
     * getGeoLocation(): get a location of the user
     * recomHandler(): called when recom-tst-button is pushed, get a recommendation list
 * RecommendationLocation
@@ -305,9 +305,18 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * lat: latitude of user location
     * lng: longitude of user location
   * functions
-    * onGetAll(lat, lng): Dispatch Action GET_RECOMS_LOC. Get a location based recommendation list on specific category, and store them to reducer.
+    * onGetAll(lat, lng): Dispatch Action GET_RECOMS_LOC. Get a location based recommendation list on specific category, and store them through reducer.
     * getGeoLocation(): get a location of the user
     * recomHandler(): called when recom-loc-button is pushed, get a recommendation list
+* Action_Review
+  * actions
+    * GET_REVIEWS: send `GET '/api/review/'` to backend, get response, store review list through reducer
+    * GET_REVIEW: send `GET '/api/review/:id/'` to backend, get response, store review detail through reducer
+    * DELETE_REVIEW: send `DELETE '/api/review/:id/'` to backend, from store, find the review with id and delete it.
+    * EDIT_REVIEW: send `EDIT '/api/review/:id/'` to backend, from store, find the review with id and edit it using response from backend.
+    * POST_REVIEW: send `POST '/api/review/'` to backend, get response, add the review to reviewList in store.
+    * GET_RESTAURANT_REVIEWS: send `GET '/api/restaurant/:id/'` to backend, get the reviews of specific restaurant and store it through reducer.
+    * GET_FRIEND_REVIEWS: send `GET '/api/friend/:id/review/'` to backend, get the reviews of specific friend id and store it through reducer.
 * ReviewDetail
   * attribute
     * marker: show marker on given position
