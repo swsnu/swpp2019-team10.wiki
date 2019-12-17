@@ -164,7 +164,7 @@ Images:
     * Alert the problem(‘food image should be uploaded’, ‘some mandatory inputs are empty’, etc.)
     * Stay in /main/upload page
 
-#### ~~6. Review page(/main/:id) (#11)~~
+#### 6. ~~Review page(/main/:id) (#11)~~
 * User can read review in detail
 * Detailed information of review is shown
 * When user click Back button…
