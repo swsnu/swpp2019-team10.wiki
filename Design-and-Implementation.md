@@ -252,8 +252,14 @@ Images:
 This is a diagram of controller. All GET actions get data from corresponding models. On the contrary, other actions(POST, PUT, DELETE) send data to corresponding models. We will transfer data in JSON form.
 ## Implementation Details
 ### Frontend design
+Diagram below represents frontend components, actions, and their relationships.
+
+
 ### Backend design
 This is Django API for our application.
+<img src="https://user-images.githubusercontent.com/46083459/70987850-0bd02e80-2104-11ea-981c-3570e854e568.png"> </img>
+* Signup
+ description
 
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
