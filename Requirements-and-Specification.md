@@ -39,7 +39,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user enters all information and try authentication, email should be sent to given user’s email.
    * If user successfully filled out form and write correct authentication code, and press submit button, new account should be added to DB, user should be redirected to main page with logged in status.
 
-#### `User Story #2 - SNS Connection` <br/>
+#### ~~`User Story #2 - SNS Connection`~~ <br/>
 > #### As a person who want to try our services with his old friends, <br/>
 > #### I want to share my experience with friends I know in other SNS. <br/>
 > #### So that I can keep sharing experience with other friends in new service. <br/>
@@ -63,14 +63,14 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Scenario:
    1. User click “Add review button”.
    2. In add review page, user must add menu name, photos, and reviews.
-   3. User can add location.
+   3. User can search restaurant in GoogleMap, and select restaurant.
    4. If user click “Submit”, then review is added, in the backend, user’s taste in food is analyzed based on these reviews.
 * Exception: User didn’t add name of the restaurant, menu name, location, and reviews.
 * Acceptance test:
    * If user didn’t add name of the restaurant, menu name, location, and reviews, alert message should pop.
    * If everything is submitted, then web goes back to review list page, and posted review should be shown.
 
-#### `User Story #4 - Create New Review using SNS` <br/>
+#### ~~`User Story #4 - Create New Review using SNS`~~ <br/>
 > #### As a person who want to store their own food pictures in SNS in our service, <br/>
 > #### I want to keep my food pictures in SNS on our service too. <br/>
 > #### So that I can get all pictures accumulated in one place. <br/>
@@ -111,28 +111,29 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Precondition: User is in the main page.
 * Scenario:
    1. User click “Location tab”.
-   2. User can see the buttons on the map where point the restaurant he/she has visited.
-   3. User can see where he/she is now using GPS.
+   2. User can move marker. Then web service shows restaurants user reviewed near the marker.
+   3. User can see the buttons on the map where point the restaurant he/she has visited.
+   4. User can see where he/she is now using GPS.
 * Exception: The GPS system does not work.
 * Acceptance test:
    * If user click the button, the more information about that restaurant is shown.
    * If user move the map, the restaurants in that location is shown.
 
-#### `User Story #7 - Recommendation before Deciding Specific Menu` <br/>
+#### `User Story #7 - Recommendation before Deciding Specific Menu(I feel hunngry!)` <br/>
 > #### As a person who think a lot about what to eat, <br/>
 > #### I want to get a recommendation about menu. <br/>
 > #### So that I can decide what I want to eat. <br/>
-* Trigger: User click “Type tab”.
+* Trigger: User click “I feel hungry!” tab.
 * Precondition: User is in the main page.
 * Scenario:
-   1. User click “Type tab”.
+   1. User click “I feel hungry!” tab.
    2. Web service recommend menu based on user reviews.
-   3. User can filter by type of food such as Korean, Western, Japanese, etc.
-   4. If user clicks one menu, user can see recipe or restaurant which menu is cooked.
+   ~~3. User can filter by type of food such as Korean, Western, Japanese, etc.~~
+   4. If user clicks one menu, user can see others' reviews of the specific menu.
 * Exception: User didn’t post review of anything or posted very few reviews.
 * Acceptance test:
-   * If user click “Type menu”, menu recommendation should be shown.
-   * The recommendation should both consider user’s and friend’s review and other’s review. (in case of Exception)
+   * If user click “I feel hungry!”, menu recommendation should be shown.
+   * ~~The recommendation should both consider user’s and friend’s review and other’s review. (in case of Exception)~~
 
 #### ~~`User Story #8 - Recommendation of Recipe with Ordering System`~~ <br/>
 > #### As a person who doesn’t want to move a lot, <br/>
