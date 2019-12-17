@@ -262,8 +262,25 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
 * Signup
  description
 * RealCalendar
-+ isDisable(date): find whether there's a review in date. If exist, return false, else, return true
-
+  * attribute
+    * friendId: id
+    * review: list
+  * function
+    * isDisable(date): find whether there's a review in date. If exist, return false, else, return true
+* Category
+  * attribute
+    * category: Dropdown(list of category)
+    * friendId: id
+* RecommendationTag
+  * attribute
+    * recoms: list of recommendation
+    * id: id
+    * data: category string
+    * user: User
+    * recom-tst-button: button
+  * functions
+    * onGetAll(): get a taste based recommendation list on specific category
+    * onGetIFH(): get a taste based recommendation list on any category
 
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
