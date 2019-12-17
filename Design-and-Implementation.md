@@ -1,7 +1,7 @@
 ## System Architecture
 <img width="659" alt="스크린샷 2019-12-17 오후 4 08 44" src="https://user-images.githubusercontent.com/43871098/70972838-aa9a6200-20e7-11ea-8f73-65d493b8b0a9.png">
 
-Our project consists of frontend and backend, and it will depend on external services for some features. Page view will be implemented with React, along with Redux for shared actions and states among components. Backend will be built using Django, with model being MySQL. Kakao Map and ML services will be used to provide and support some of our services.
+Our project consists of frontend and backend, and it will depend on external services for some features. Page view will be implemented with React, along with Redux for shared actions and states among components. Backend will be built using Django, with model being MySQL. Google Map and Azure Text Analyzer services will be used to provide and support some of our services.
 ***
 ## Model
 <p align="center">
@@ -185,9 +185,9 @@ This is Django API for our application.
 |  | ``` api/friend/:friend_id/review/ ``` | Get friend's review list | X | X | X |
 | | ``` api/friend/:friend_id/review/:review_id/ ``` | Get friend's specified review | X | X | X |
 | Restaurant | ``` api/restaurant/:restaurant_id/ ``` | Get restaurant review list | X | X | X |
-| Recommendation | ```review/:review_id/recomloc/:coordinate_val/``` | Get location-based recommendation list on specific category, in 1km range from coordinate_val | X | X | X |
-| | ```review/:review_id/recomtst/:coordinate_val/``` | Get taste-based recommendation list on specific category, in 10km range from coordinate_val | X | X | X |
-| | ```recomifh/:coordinate_val/``` | Get taste-based recommendation list on any category, in 10km range from coordinate_val | X | X | X |
+| Recommendation | ```api/review/:review_id/recomloc/:coordinate_val/``` | Get location-based recommendation list on specific category, in 1km range from coordinate_val | X | X | X |
+| | ```api/review/:review_id/recomtst/:coordinate_val/``` | Get taste-based recommendation list on specific category, in 10km range from coordinate_val | X | X | X |
+| | ```api/recomifh/:coordinate_val/``` | Get taste-based recommendation list on any category, in 10km range from coordinate_val | X | X | X |
 
 
 ``` api/signup/ ```
@@ -255,6 +255,16 @@ This is Django API for our application.
 ``` api/friend/:friend_id/review/:review_id ```
 - GET
    * return json response: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
+
+``` api/restaurant/:restaurant_id/ ```
+- GET
+   * return json list: each element: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
+
+```api/review/:review_id/recomloc/:coordinate_val/```
+```api/review/:review_id/recomtst/:coordinate_val/```
+```api/recomifh/:coordinate_val/```
+- GET
+   * return json list: each element: ```{ 'id': id, 'name': string, 'longitude': float, 'latitude': float, 'rating': float, 'my_rating': float, 'other_rating': float }```
 
 Date format should be `YYYY-MM-DD` (Leading zero must be included)
 
