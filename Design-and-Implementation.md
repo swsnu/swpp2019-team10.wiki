@@ -245,7 +245,7 @@ Images:
 ***
 ## Controller
 <p align="center">
-<img src="https://user-images.githubusercontent.com/32262002/67068535-59d4be80-f1b5-11e9-9052-502c318e8863.png" width="50%">
+<img src="https://user-images.githubusercontent.com/32262002/70992630-7043bb80-210d-11ea-90ef-1675709c2628.png" width="50%">
 </img>
 </p>
 
@@ -268,7 +268,7 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | User | ``` api/signup/ ``` | X | Create new user | X | X |
-| | ``` api/signup_dupcheck/ ``` | X | Check if username exists | X | X |
+| | ``` api/signup_dupcheck/ ``` | X | Check if username and nickname exists | X | X |
 | | ``` api/signup/:profile_id/image/ ``` | X | Add profile image | X | X |
 | | ``` api/signin/ ``` | X | Log in | X | X |
 | | ``` api/signout/ ``` | Log out | X | X | X |
