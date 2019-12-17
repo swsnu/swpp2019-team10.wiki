@@ -211,11 +211,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
 
 ***
 ## User Interface Requirements
- ### Introduce Page
-
-<img src="https://user-images.githubusercontent.com/46083459/70972435-bc2f3a00-20e6-11ea-8498-89ca4cd9a763.png" width=400></img>
-<img src="https://user-images.githubusercontent.com/46083459/70972435-bc2f3a00-20e6-11ea-8498-89ca4cd9a763.png" width=400></img>
-<img src="https://user-images.githubusercontent.com/46083459/70972435-bc2f3a00-20e6-11ea-8498-89ca4cd9a763.png" width=400></img>
+<img src="https://user-images.githubusercontent.com/46083459/70978706-99efe900-20f3-11ea-916c-1113232e11c2.png" width=400></img>
 ***
 ## Revision History
 * Rev. 1.00. 2019-10-05
