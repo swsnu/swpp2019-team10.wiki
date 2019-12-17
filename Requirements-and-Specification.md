@@ -22,22 +22,21 @@ Its competitors in the market include Naver Map and Mango Plate.
 Those two competitors share the blind spot that users cannot feel the utility in leaving their experience. Even if they post comments on Naver Map or Mango Plate, the platforms do not provide services tailored to those reviews. In addition, posting, sorting and analyzing their records, like professional blogs and reviewers, is a hassle, which makes a big difference in that it automatically handles those tasks and allows users to benefit from their immediate use of the service.
 ***
 ## User Stories
+
 #### `User Story #1 - Sign Up` <br/>
 > #### As a person who wants to try using our service, <br/>
 > #### I want to try the new food SNS service. <br/>
 > #### So that I can share my food experience. <br/>
-* Trigger: User click register button on login page.
-* Preconditions: User is in login page.
+* Trigger: User click register button on introduce page.
+* Preconditions: User is in introduce page.
 * Scenario:
    1. User clicks register button.
    2. User inputs their account information.
-   3. Authentication email will be sent to user’s email.
-   4. User writes down authentication code, and press submit button.
-   5. New account is created, and user is logged in with that account in main page.
+   4. User presses submit button.
+   5. New account is created, login pop up is closed.
 * Exception: Account management system is down.
 * Acceptance test:
-   * If user enters all information and try authentication, email should be sent to given user’s email.
-   * If user successfully filled out form and write correct authentication code, and press submit button, new account should be added to DB, user should be redirected to main page with logged in status.
+   * If user successfully filled out form, and press submit button, new account should be added to DB, user should be on introduce page.
 
 #### ~~`User Story #2 - SNS Connection`~~ <br/>
 > #### As a person who want to try our services with his old friends, <br/>
@@ -62,13 +61,14 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Preconditions: User is in the main page.
 * Scenario:
    1. User click “Add review button”.
-   2. In add review page, user must add menu name, photos, and reviews.
-   3. User can search restaurant in GoogleMap, and select restaurant.
-   4. If user click “Submit”, then review is added, in the backend, user’s taste in food is analyzed based on these reviews.
-* Exception: User didn’t add name of the restaurant, menu name, location, and reviews.
+   2. In add review pop up, user must write menu name, photos, and reviews.
+   3. User must choose rating of the food.
+   3. User must select category of the food.
+   3. User must search restaurant in GoogleMap, and select restaurant by clicking on marker.
+   4. If user click “Submit”, then review is added, in the backend, user’s taste in food is analyzed based on these reviews. Tag is attached to the review.
+* Exception: User didn’t select restaurant or write menu name, and reviews. Or didn't choose category, rating of food.
 * Acceptance test:
-   * If user didn’t add name of the restaurant, menu name, location, and reviews, alert message should pop.
-   * If everything is submitted, then web goes back to review list page, and posted review should be shown.
+   * If everything is submitted, then add review pop up is closed, and posted review should be shown.
 
 #### ~~`User Story #4 - Create New Review using SNS`~~ <br/>
 > #### As a person who want to store their own food pictures in SNS in our service, <br/>
@@ -111,13 +111,14 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Precondition: User is in the main page.
 * Scenario:
    1. User click “Location tab”.
-   2. User can move marker. Then web service shows restaurants user reviewed near the marker.
-   3. User can see the buttons on the map where point the restaurant he/she has visited.
-   4. User can see where he/she is now using GPS.
+   2. User can see where he/she is now using geolocation information.
+   3. User can move marker. Then web service shows restaurants user reviewed near the marker.
+   4. User can see markers on the map pointing the restaurant he/she has visited.
+   5. User can see preview of reviews.
 * Exception: The GPS system does not work.
 * Acceptance test:
-   * If user click the button, the more information about that restaurant is shown.
-   * If user move the map, the restaurants in that location is shown.
+   * If user click the detail button, the more information about that review is shown.
+   * If user move the marker, the restaurants in that location is shown.
 
 #### `User Story #7 - Recommendation before Deciding Specific Menu(I feel hunngry!)` <br/>
 > #### As a person who think a lot about what to eat, <br/>
