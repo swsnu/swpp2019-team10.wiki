@@ -340,7 +340,7 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
      * search: Props passed to GoogleMap. Enable SearchBox in GoogleMap.
      * center: Map's center position. Marker's default position is set to center position. Consists of latitude and longitude. Passed to GoogleMap as props.
      * getInfo: funtion. Get place api information from GoogleMap.
-   * actions
+   * functions
      * onPostReview(): Dispatch Action POST_REVIEW, post review data through backend API and store it through reducer. Called when submit button is active and clicked, and modal is on 'ADD' mode.
      * onEditReview(): Dispatch Action EDIT_REVIEW, edit review data through backend API and store it through reducer. Called when submit button is active and clicked, and modal is on 'EDIT' mode.
      * editContentHandler(): Retrive review data from component state, and dispatch onEditReview() to edit review. Once action is finished, close modal.
@@ -351,7 +351,8 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
      * mapInstance: Google map's instance. Used as api functions' arguments.
      * mapApi: Google map's API class. API functions are mapped in the class.
 SearchBox
-   * onPlacesChanged(): When user searched keyword with SearchBox, places information is retrived and filtered. Markers will be placed with this function. Also map's bounds are adjusted based on places.
+   * functions
+    * onPlacesChanged(): When user searched keyword with SearchBox, places information is retrived and filtered. Markers will be placed with this function. Also map's bounds are adjusted based on places.
 
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
