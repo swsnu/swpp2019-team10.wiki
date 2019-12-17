@@ -1,5 +1,5 @@
 ## System Architecture
-![image](https://user-images.githubusercontent.com/54742258/67041690-28ca9e80-f161-11e9-9af0-429e18b98743.png)
+<img width="659" alt="스크린샷 2019-12-17 오후 4 08 44" src="https://user-images.githubusercontent.com/43871098/70972838-aa9a6200-20e7-11ea-8f73-65d493b8b0a9.png">
 
 Our project consists of frontend and backend, and it will depend on external services for some features. Page view will be implemented with React, along with Redux for shared actions and states among components. Backend will be built using Django, with model being MySQL. Kakao Map and ML services will be used to provide and support some of our services.
 ***
