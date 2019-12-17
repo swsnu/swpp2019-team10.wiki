@@ -15,25 +15,9 @@ The JSONfield is referenced by https://django-mysql.readthedocs.io/en/latest/mod
 
 ## View
 
-Images:
- #1 Introduce
- #2 Signup Modal
- #3 Login Modal
- #4 Main
- #5 View Change
- #6 Go to Friend's home
- #7 Find Friend
- #8 I feel hungry
- #9 Upload a review
- #10 Review Detail
- #11 Review Edit
- #12 Get a Recommendation
- #13 Location Based Recommendation
- #14 Location Based Recommendation Detail
- #15 Taste Based Recommendation
- #16 Taste Based Recommendation Detail
-
+## View
 #### 1. Introduce Page (/introduce)
+<img src="https://user-images.githubusercontent.com/46083459/70988724-aed57800-2105-11ea-802b-f5087e72f4ed.png" width="50%"> <br>
 * Unauthorized user can only access this page. If user is logged in, redirect to `/main`.
 * User can read how our service will work, why he/she should use our service, what our service will offer him/her.
  * when user clicks Login button...
@@ -43,58 +27,72 @@ Images:
  * when user clicks how/why/what tab, scroll down automatically to proper location of page.
 
 #### 2. Signup Modal
+<img src="https://user-images.githubusercontent.com/46083459/70988726-af6e0e80-2105-11ea-876c-6e4dfd4c9de9.png" width="50%"> <br>
 * User can register new account
   * ID, password, password confirmation, nickname are essential inputs. Others are optional.
-  * When the input is invalid, popup automatically appears and notifies how the input should be.
-  * When the user submitted with duplicated username or nickname, the error message appears.
+  * When the input is invalid, popup automatically appears and notifies how the input should be. <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988728-af6e0e80-2105-11ea-886f-f00de4b43380.png" width="50%"> <br>
+  * When the user submitted with duplicated username or nickname, the error message appears. <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988727-af6e0e80-2105-11ea-8a37-63026d3c8856.png" width="50%"> <br>
   * When user successfully signed up, create new account and the modal closes.
 
 #### 3. Login Modal
+<img src="https://user-images.githubusercontent.com/46083459/70988729-b006a500-2105-11ea-8a63-c1f97369f832.png" width="50%"> <br>
 * User can login and go to main page
 * User should put correct ID and password to log in
 * When user click Login button...
   * if ID and password match...
     * Go to main page
-  * else...
+  * else... <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988730-b006a500-2105-11ea-9950-f28c3a71bec1.png" width="50%"> <br>
     * Message that indicates ID or password is wrong appears.
 * When user clicks Register button...
   * Opens signup modal.
 
 #### 4. Main page(/main)
+<img src="https://user-images.githubusercontent.com/46083459/70988732-b006a500-2105-11ea-89d7-410871b88351.png" width="50%"> <br>
 * Users can see their reviews in various ways.
   * Default
     * User can see his/her reviews in order of LIFO. (List in, First out)
-  * Calendar
+  * Calendar <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988734-b09f3b80-2105-11ea-810c-72cba1f7863d.png" width="50%"> <br>
     * If user selects calendar view, user can see reviews in calendar
     * If user clicks specific date...
       * user can see reviews he/she wrote at specific date
     * Date which doesn't consist any reviews are disabled.
-  * Location
+  * Location <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988736-b09f3b80-2105-11ea-8f24-e102d7182d45.png" width="50%"> <br>
     * If user selects location view, user can reviews of selected area of map.
     * If user sets specific location of search by moving the marker.
       * user can see all reviews he/she wrote if the map covers the location of restaurant.
-  * Category
+  * Category <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988735-b09f3b80-2105-11ea-858f-c317583cc6c8.png" width="50%"> <br>
     * If user selects category view, user can see dropdown list of category, such as Chinese food and Korean food.
     * If user clicks specific type of category, user can see list of reviews corresponding to its type.
 * When user click See Review button…
   * Open the ReviewDetail Modal.
 
 #### 5 View Select Region
-  * When user clicks the dropdown menu...
+  * When user clicks the dropdown menu... <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988737-b137d200-2105-11ea-8659-c4408e4edd61.png" width="50%"> <br>
    * User can select the view type by selecting the dropdown menu.
 
 #### 6 Go to Friend's Home
-  * When user clicks the dropdown menu...
-   * List of friends appears.
+  * When user clicks the dropdown menu... <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988740-b137d200-2105-11ea-8db0-6c0b0f294751.png" width="50%"> <br>
+   * List of friends appears. <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988738-b137d200-2105-11ea-99c4-e871b6b3bd4a.png" width="50%"> <br>
    * When user choose one of them, redirect to that user's main page.
 
 #### 7 Find Friend
   * When user search the friends
    * Autocomplete popup appears so that the user can select the user he/she is finding.
    * User can add friends by clicking 'Add' button.
-   * When no user is found, notifty it.
+   * When no user is found, notifty it. <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988741-b137d200-2105-11ea-86ec-a241f9f2faf0.png" width="50%"> <br>
 
-#### 8 I Feel Hungry Modal
+#### 8 I Feel Hungry Modal 
+<img src="https://user-images.githubusercontent.com/46083459/70988743-b1d06880-2105-11ea-8840-388901132b58.png" width="50%"> <br>
 * User can see recommendation of restaurants with in 10km range from user's location, based on taste
 * send request to ```api/recomfsh/:coordinate_val/``` , gets list of restaurants
 * In left side of the Modal, there's a bar graph showing user's taste.
@@ -104,7 +102,9 @@ Images:
   * Restaurant Review Modal is opened
 * When user's mouse cursor points one of the bar in the graph
   * value of the bar is shown
+
 #### 9 FormReview Modal (Add Mode)
+<img src="https://user-images.githubusercontent.com/46083459/70988748-b1d06880-2105-11ea-8f03-a69a291ef034.png" width="50%"> <br>
 * User can upload new review
 * Food Image, Food Category, Food Name, Rating, Content, Restaurant are essential input.
 * User can select category using drop down box.
@@ -120,7 +120,8 @@ Images:
 	* Markers of restaurant and places with food are shown.
 	* When user clicks marker...
 		* Restaurant field is automatically filled.
-		* Restaurant's information is fetched from google map.
+		* Restaurant's information is fetched from google map. <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988745-b1d06880-2105-11ea-8f8c-7ae46d9b1248.png" width="50%"> <br>
 * When user click Back button…
   * Close FormReview Modal.
 * When user click Submit button…
@@ -129,7 +130,9 @@ Images:
     * Close FormReview Modal.
   * Else…
     * Button is disabled.
+
 #### 9 FormReview Modal (Edit Mode)
+<img src="https://user-images.githubusercontent.com/46083459/70988750-b268ff00-2105-11ea-9121-4db6e1751ab9.png" width="50%"> <br>
 * User can edit existing review
 * Other people's reviews aren't editable
 * Food Category, Food Name, Rating, Content are essential inputs
@@ -146,6 +149,7 @@ Images:
     * Button is disabled.
 
 #### 11 ReviewDetail Modal
+<img src="https://user-images.githubusercontent.com/46083459/70988749-b268ff00-2105-11ea-840d-597cc4798ef8.png" width="50%"> <br>
 * User can read review in detail
 * Author, date, food name and category is displayed in header.
 * Image of the food, restaurant on google map, restaurant's name, tags, rating, content are shown as contents
@@ -154,7 +158,9 @@ Images:
 * When user click Get Recommendation button…
   * Recommendation modal is opened
   * review id is passed to Recommendation modal
+
 #### 12 Recommendation Modal
+<img src="https://user-images.githubusercontent.com/46083459/70988751-b268ff00-2105-11ea-86c8-e8632eae6488.png" width="50%"> <br>
 * User can select between recommendation by location or recommendation by taste
 * Consist of Recommendation Location Modal trigger button and Recommendation Taste Modal trigger button
 * When user click Back button…
@@ -163,15 +169,20 @@ Images:
   * Recommendation Location Modal is opened
 * When user click Recommendation by Taste button...
   * Recommendation Taste Modal is opened
+
 #### 13 Recommendation Location Modal
+<img src="https://user-images.githubusercontent.com/46083459/70988752-b3019580-2105-11ea-91ae-11f39bb5905c.png" width="50%"> <br>
 * User can see recommendation of restaurants with in 1km range from user's location
 * send request to ```api/review/:review_id/recomloc/:coordinate_val/``` , gets list of restaurants
 * In left side of the Modal, Google Map is shown
 * When user click Back button…
   * Recommendation Location  Modal is closed
 * When user click one of the restaurant...
-  * Restaurant Review Modal is opened
+  * Restaurant Review Modal is opened <br>
+<img src="https://user-images.githubusercontent.com/46083459/70988753-b3019580-2105-11ea-94e6-c58d46742de6.png" width="50%"> <br>
+
 #### 14 Recommendation Taste Modal
+<img src="https://user-images.githubusercontent.com/46083459/70988754-b3019580-2105-11ea-9649-f0f208bfcda8.png" width="50%"> <br>
 * User can see recommendation of restaurants with in 10km range from user's location, based on taste
 * send request to ```api/review/:review_id/recomtst/:coordinate_val/``` , gets list of restaurants
 * In left side of the Modal, there's a bar graph showing user's taste.
@@ -181,7 +192,9 @@ Images:
   * Restaurant Review Modal is opened
 * When user's mouse cursor points one of the bar in the graph
   * value of the bar is shown
+
 #### 15 Restaurant Review Modal
+<img src="https://user-images.githubusercontent.com/46083459/70988756-b39a2c00-2105-11ea-879e-ec123b726b87.png" width="50%"> <br>
 * User can see list of reviews in specific restaurant
 * When user click Back button…
   * Restaurant Review Modal is closed
