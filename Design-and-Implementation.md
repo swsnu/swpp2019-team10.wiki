@@ -94,16 +94,63 @@ Images:
    * When no user is found, notifty it.
 
 #### 8 I Feel Hungry Modal
-#### 9 FormReview Modal
-#### 10 ReviewDetail Modal
-#### 11 Review Edit Modal
+#### 9 FormReview Modal (Add Mode)
+* User can upload new review
+* Food Image, Food Category, Food Name, Rating, Content, Restaurant are essential input.
+* User can select category using drop down box.
+* When user clicks drop down box...
+	* List of categories are shown
+	* When user clicks category...
+		* Category is selected and displayed on drop down box.
+		* Drop down menu is closed.
+	* When user clicks outside the selection menu...
+		* Drop down menu is closed.
+* User can search restaurant on google map.
+* When user search on google map...
+	* Markers of restaurant and places with food are shown.
+	* When user clicks marker...
+		* Restaurant field is automatically filled.
+		* Restaurant's information is fetched from google map.
+* When user click Back button…
+  * Close FormReview Modal.
+* When user click Submit button…
+  * If essential inputs are not empty and every inputs meet the conditions…
+    * Upload new review
+    * Close FormReview Modal.
+  * Else…
+    * Button is disabled.
+#### 9 FormReview Modal (Edit Mode)
+* User can edit existing review
+* Other people's reviews aren't editable
+* Food Category, Food Name, Rating, Content are essential inputs
+* Other inputs aren't editable.
+* Restaurant's location is visible through google map.
+* Data from existing review is loaded when modal is opened.
+* When user click Back button…
+  * Close FormReview Modal
+* When user click Submit button…
+  * If essential inputs are not empty and every inputs meet the conditions…
+    * Edit selected review.
+    * Close FormReview Modal
+  * Else…
+    * Button is disabled.
+ 
+#### 11 ReviewDetail Modal
+* User can read review in detail
+* Author, date, food name and category is displayed in header.
+* Image of the food, restaurant on google map, restaurant's name, tags, rating, content are shown as contents
+* When user click Back button…
+  * ReviewDetail modal is closed
+* When user click Get Recommendation button…
+  * Recommendation modal is opened
+  * review id is passed to Recommendation modal
 #### 12 Recommendation Modal
 #### 13 Recommendation Location Modal
 #### 14 Recommendation Location Detail Modal
 #### 15 Recommendation Taste Modal
 #### 16 Recommendation Taste Detail Modal
 
-#### 5. Upload page(/main/upload) (#9)
+#### 5. ~~Upload page(/main/upload) (#9)~~
 * User can upload new review
 * Food Image, Food Name, Rating are essential inputs
 * Comment is an optional input.
@@ -117,7 +164,7 @@ Images:
     * Alert the problem(‘food image should be uploaded’, ‘some mandatory inputs are empty’, etc.)
     * Stay in /main/upload page
 
-#### 6. Review page(/main/:id) (#11)
+#### ~~6. Review page(/main/:id) (#11)~~
 * User can read review in detail
 * Detailed information of review is shown
 * When user click Back button…
