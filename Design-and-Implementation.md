@@ -5,13 +5,14 @@ Our project consists of frontend and backend, and it will depend on external ser
 ***
 ## Model
 <p align="center">
-<img src="https://user-images.githubusercontent.com/32262002/67068534-59d4be80-f1b5-11e9-954a-e41476f7d11a.png" width="75%">
+<img src="https://user-images.githubusercontent.com/32262002/70985832-23a5b380-2100-11ea-9fc1-7661675ed15a.png" width="75%">
 </img>
 </p>
 
 This is a schema diagram based on Django. Each rectangle stands for one Django model and each pair of variable name and type in the model stands for field. The first one of those pairs is primary key of that model.
 
-The location field will be referenced by https://github.com/caioariede/django-location-field. Our restaurant and review model will contain this field. The json field will be referenced by https://django-mysql.readthedocs.io/en/latest/model_fields/json_field.html. Our user model will contain this for saving the taste of each user.
+The JSONfield is referenced by https://django-mysql.readthedocs.io/en/latest/model_fields/json_field.html. Our user model will contain this for saving the taste of each user.
+
 ## View
 
 Images:
@@ -94,6 +95,15 @@ Images:
    * When no user is found, notifty it.
 
 #### 8 I Feel Hungry Modal
+* User can see recommendation of restaurants with in 10km range from user's location, based on taste
+* send request to ```api/recomfsh/:coordinate_val/``` , gets list of restaurants
+* In left side of the Modal, there's a bar graph showing user's taste.
+* When user click Back button…
+  * Recommendation Taste  Modal is closed
+* When user click one of the restaurant...
+  * Restaurant Review Modal is opened
+* When user's mouse cursor points one of the bar in the graph
+  * value of the bar is shown
 #### 9 FormReview Modal (Add Mode)
 * User can upload new review
 * Food Image, Food Category, Food Name, Rating, Content, Restaurant are essential input.
@@ -145,10 +155,39 @@ Images:
   * Recommendation modal is opened
   * review id is passed to Recommendation modal
 #### 12 Recommendation Modal
+* User can select between recommendation by location or recommendation by taste
+* Consist of Recommendation Location Modal trigger button and Recommendation Taste Modal trigger button
+* When user click Back button…
+  * Recommendation Modal is closed
+* When user click Recommendation by Location button…
+  * Recommendation Location Modal is opened
+* When user click Recommendation by Taste button...
+  * Recommendation Taste Modal is opened
 #### 13 Recommendation Location Modal
-#### 14 Recommendation Location Detail Modal
-#### 15 Recommendation Taste Modal
-#### 16 Recommendation Taste Detail Modal
+* User can see recommendation of restaurants with in 1km range from user's location
+* send request to ```api/review/:review_id/recomloc/:coordinate_val/``` , gets list of restaurants
+* In left side of the Modal, Google Map is shown
+* When user click Back button…
+  * Recommendation Location  Modal is closed
+* When user click one of the restaurant...
+  * Restaurant Review Modal is opened
+#### 14 Recommendation Taste Modal
+* User can see recommendation of restaurants with in 10km range from user's location, based on taste
+* send request to ```api/review/:review_id/recomtst/:coordinate_val/``` , gets list of restaurants
+* In left side of the Modal, there's a bar graph showing user's taste.
+* When user click Back button…
+  * Recommendation Taste  Modal is closed
+* When user click one of the restaurant...
+  * Restaurant Review Modal is opened
+* When user's mouse cursor points one of the bar in the graph
+  * value of the bar is shown
+#### 15 Restaurant Review Modal
+* User can see list of reviews in specific restaurant
+* When user click Back button…
+  * Restaurant Review Modal is closed
+* When user click one of the review...
+  * Review Detail Modal is opened
+
 
 #### 5. ~~Upload page(/main/upload) (#9)~~
 * User can upload new review
@@ -206,20 +245,30 @@ Images:
 ***
 ## Controller
 <p align="center">
-<img src="https://user-images.githubusercontent.com/32262002/67068535-59d4be80-f1b5-11e9-9052-502c318e8863.png" width="50%">
+<img src="https://user-images.githubusercontent.com/32262002/70992630-7043bb80-210d-11ea-90ef-1675709c2628.png" width="50%">
 </img>
 </p>
 
 This is a diagram of controller. All GET actions get data from corresponding models. On the contrary, other actions(POST, PUT, DELETE) send data to corresponding models. We will transfer data in JSON form.
 ## Implementation Details
 ### Frontend design
+Diagram below represents frontend components, actions, and their relationships.
+
+
 ### Backend design
 This is Django API for our application.
+<img src="https://user-images.githubusercontent.com/46083459/70987850-0bd02e80-2104-11ea-981c-3570e854e568.png"> </img>
+arrow between RestaurantReview and ReviewPreview should point ReviewPreview
+* Signup
+ description
+* RealCalendar
++ isDisable(date): find whether there's a review in date. If exist, return false, else, return true
+
 
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | User | ``` api/signup/ ``` | X | Create new user | X | X |
-| | ``` api/signup_dupcheck/ ``` | X | Check if username exists | X | X |
+| | ``` api/signup_dupcheck/ ``` | X | Check if username and nickname exists | X | X |
 | | ``` api/signup/:profile_id/image/ ``` | X | Add profile image | X | X |
 | | ``` api/signin/ ``` | X | Log in | X | X |
 | | ``` api/signout/ ``` | Log out | X | X | X |
