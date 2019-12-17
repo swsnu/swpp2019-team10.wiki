@@ -180,7 +180,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Acceptance test:
    * If user click “Get Recommendation” and "Recommendation by Location", menu recommendation should be shown.
 
-#### `User Story #15 - Recommendation by Taste` <br/>
+#### `User Story #11 - Recommendation by Taste` <br/>
 > #### As a person who finds restaurant selling review's menu, <br/>
 > #### I want to get a recommendation about menu. <br/>
 > #### So that I can decide what I want to eat. <br/>
