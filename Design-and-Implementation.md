@@ -5,13 +5,14 @@ Our project consists of frontend and backend, and it will depend on external ser
 ***
 ## Model
 <p align="center">
-<img src="https://user-images.githubusercontent.com/32262002/67068534-59d4be80-f1b5-11e9-954a-e41476f7d11a.png" width="75%">
+<img src="https://user-images.githubusercontent.com/32262002/70985832-23a5b380-2100-11ea-9fc1-7661675ed15a.png" width="75%">
 </img>
 </p>
 
 This is a schema diagram based on Django. Each rectangle stands for one Django model and each pair of variable name and type in the model stands for field. The first one of those pairs is primary key of that model.
 
-The location field will be referenced by https://github.com/caioariede/django-location-field. Our restaurant and review model will contain this field. The json field will be referenced by https://django-mysql.readthedocs.io/en/latest/model_fields/json_field.html. Our user model will contain this for saving the taste of each user.
+The JSONfield is referenced by https://django-mysql.readthedocs.io/en/latest/model_fields/json_field.html. Our user model will contain this for saving the taste of each user.
+
 ## View
 
 Images:
