@@ -63,9 +63,9 @@ Those two competitors share the blind spot that users cannot feel the utility in
    1. User click “Add review button”.
    2. In add review pop up, user must write menu name, photos, and reviews.
    3. User must choose rating of the food.
-   3. User must select category of the food.
-   3. User must search restaurant in GoogleMap, and select restaurant by clicking on marker.
-   4. If user click “Submit”, then review is added, in the backend, user’s taste in food is analyzed based on these reviews. Tag is attached to the review.
+   4. User must select category of the food.
+   5. User must search restaurant in GoogleMap, and select restaurant by clicking on marker.
+   6. If user click “Submit”, then review is added, in the backend, user’s taste in food is analyzed based on these reviews. Tag is attached to the review.
 * Exception: User didn’t select restaurant or write menu name, and reviews. Or didn't choose category, rating of food.
 * Acceptance test:
    * If everything is submitted, then add review pop up is closed, and posted review should be shown.
