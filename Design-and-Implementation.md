@@ -362,6 +362,18 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
 SearchBox
    * functions
     * onPlacesChanged(): When user searched keyword with SearchBox, places information is retrived and filtered. Markers will be placed with this function. Also map's bounds are adjusted based on places.
+* Action_User
+  * actions
+    * GET_USER_INFO: send `GET '/api/'` to backend, get response, store user information. If it fails, set user state as not logged in and initialize user information through reducer.
+    * LOGIN: send `POST '/api/signin/'` to backend, get response, and set user state as logged in. If it fails set user state as not logged in through reducer.
+    * FIND_ID: send `POST '/api/signup_dupcheck/'` to backend, get response, and store duplicate check result through reducer.
+    * REGISTER: send `POST '/api/signup/'` to backend, get response.
+    * LOGOUT: set user state as not logged in and initialize user information through reducer.
+    * GET_FRIENDS: send `GET '/api/friends/'` to backend, get response, and store friends list through reducer.
+    * SEARCH_USER: send `GET '/api/search_user/${prefix}/'` to backend, get response, and store user search list through reducer.
+    * ADD_FRIEND: send `POST '/api/friends/'` to backend, get response, and clean user search result through reducer and dispatch GET_FRIENDS and GET_USER_INFO to update friends information.
+    * DELETE_FRIEND: send `DELETE '/api/friends/${id}/'` to backend, get response, and clean user search result through reducer and dispatch GET_FRIENDS and GET_USER_INFO to update friends information.
+    * GET_FRIEND_INFO: send `GET '/api/friends/${id}/'` to backend, get response, and store friend's information through reducer.
 
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
