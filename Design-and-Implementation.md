@@ -258,8 +258,12 @@ Diagram below represents frontend components, actions, and their relationships.
 ### Backend design
 This is Django API for our application.
 <img src="https://user-images.githubusercontent.com/46083459/70987850-0bd02e80-2104-11ea-981c-3570e854e568.png"> </img>
+arrow between RestaurantReview and ReviewPreview should point ReviewPreview
 * Signup
  description
+* RealCalendar
++ isDisable(date): find whether there's a review in date. If exist, return false, else, return true
+
 
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
