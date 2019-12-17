@@ -188,7 +188,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user click “restaurants”, user will be given list of restaurants serving the food, and in a certain distance the user set.
    * If user click one of the restaurants in the list, user should be given detailed information to reach restaurant.
 
-#### `User Story #11 - Helps` <br/>
+#### ~~`User Story #11 - Helps`~~ <br/>
 > #### As a person who started to use our service, <br/>
 > #### I want to know how to use our web page. <br/>
 > #### So that I can enjoy the service. <br/>
@@ -201,6 +201,36 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Acceptance test:
    * If user click the helps button, the first one of pictures appears. User can flip through the pictures. (If we make how to use by pictures)
    * If user click the helps button, the playable video appears. (If we make by video)
+
+#### `User Story #12 - Recommendation by Location` <br/>
+> #### As a person who finds restaurant nearby selling review's menu, <br/>
+> #### I want to get a recommendation about menu. <br/>
+> #### So that I can decide what I want to eat. <br/>
+* Trigger: User click "Get Recommendation" button and then “Recommendation by Location” button.
+* Precondition: User is in the review detail modal.
+* Scenario:
+   1. User click “Get Recommendation” button and then "Recommendation by Location" button.
+   2. Web service recommend menu based on user reviews within 1 kilometer.
+   ~~3. User can filter by type of food such as Korean, Western, Japanese, etc.~~
+   4. If user clicks one menu, user can see others' reviews of the specific menu.
+* Exception: User didn’t post review of anything or posted very few reviews.
+* Acceptance test:
+   * If user click “Get Recommendation” and "Recommendation by Location", menu recommendation should be shown.
+
+#### `User Story #13 - Recommendation by Taste` <br/>
+> #### As a person who finds restaurant selling review's menu, <br/>
+> #### I want to get a recommendation about menu. <br/>
+> #### So that I can decide what I want to eat. <br/>
+* Trigger: User click "Get Recommendation" button and then “Recommendation by Taste” button.
+* Precondition: User is in the review detail modal.
+* Scenario:
+   1. User click “Get Recommendation” button and then "Recommendation by Taste" button.
+   2. Web service recommend menu based on user reviews and taste within 10 kilometer.
+   ~~3. User can filter by type of food such as Korean, Western, Japanese, etc.~~
+   4. If user clicks one menu, user can see others' reviews of the specific menu.
+* Exception: User didn’t post review of anything or posted very few reviews.
+* Acceptance test:
+   * If user click “Get Recommendation” and "Recommendation by Taste", menu recommendation should be shown.
 
 ### Future Iterations(Expectation)
 ##### Sprint 2 - Design and Planning
