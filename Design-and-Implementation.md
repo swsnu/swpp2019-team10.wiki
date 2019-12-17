@@ -78,30 +78,30 @@ Images:
 * When user click See Review button…
   * Open the ReviewDetail Modal.
 
- #5 View Select Region
+#### 5 View Select Region
   * When user clicks the dropdown menu...
    * User can select the view type by selecting the dropdown menu.
 
- #6 Go to Friend's Home
+#### 6 Go to Friend's Home
   * When user clicks the dropdown menu...
    * List of friends appears.
    * When user choose one of them, redirect to that user's main page.
 
- #7 Find Friend
+#### 7 Find Friend
   * When user search the friends
    * Autocomplete popup appears so that the user can select the user he/she is finding.
    * User can add friends by clicking 'Add' button.
    * When no user is found, notifty it.
 
- #8 I Feel Hungry Modal
- #9 FormReview Modal
- #10 ReviewDetail Modal
- #11 Review Edit Modal
- #12 Recommendation Modal
- #13 Recommendation Location Modal
- #14 Recommendation Location Detail Modal
- #15 Recommendation Taste Modal
- #16 Recommendation Taste Detail Modal
+#### 8 I Feel Hungry Modal
+#### 9 FormReview Modal
+#### 10 ReviewDetail Modal
+#### 11 Review Edit Modal
+#### 12 Recommendation Modal
+#### 13 Recommendation Location Modal
+#### 14 Recommendation Location Detail Modal
+#### 15 Recommendation Taste Modal
+#### 16 Recommendation Taste Detail Modal
 
 #### 5. Upload page(/main/upload) (#9)
 * User can upload new review
