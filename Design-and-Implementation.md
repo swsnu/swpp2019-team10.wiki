@@ -227,27 +227,30 @@ This is Django API for our application.
 
 ``` api/review/ ```
 - GET
-   * return json list: each element: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "image": url, "rating": float, "date": string}`
+   * return json list: each element: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
 - POST
-   * require json `{"restaurant_name": string, "menu_name": string, "content": string, "rating": float}`
+   * require json: ```{'restaurant_name': string, 'menu_name': string, 'content': string, 'rating': float, 'category': string, 'placeid': id, 'longitude': float, 'latitude': float}```
+   * return json: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
 
 ``` api/review/:review_id/ ```
 - GET
-   * return json response `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string, "image": url, "rating": float, "date": string}`
+   * return json response ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
 - PUT
-   * require json `{"restaurant_name": string, "menu_name": string, "content": string, "rating": float}`
+   * require json ```{'restaurant_name': string, 'menu_name': string, 'content': string, 'rating': float, 'category': string, 'placeid': id, 'longitude': float, 'latitude': float}```
+   * return json ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
 
 ``` api/review/:review_id/image/ ```
 - POST
    * require multipart/form-data `"image":file`
+   * return json: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
 
 ``` api/friend/:friend_id/review/ ```
 - GET
-   * return json list: each element: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string,  "image": url, "rating": float, "date": string}`
+   * return json list: each element: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
 
-``` api/friend/:friend_id/review/ ```
+``` api/friend/:friend_id/review/:review_id ```
 - GET
-   * return json response: `{"id": id, "author": id, "restaurant": id, "menu": id, "content": string,  "image": url, "rating": float, "date": string}`
+   * return json response: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
 
 Date format should be `YYYY-MM-DD` (Leading zero must be included)
 
