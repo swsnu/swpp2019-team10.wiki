@@ -276,7 +276,7 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * parseDate(dateInfo): convert dateInfo to YYYY-MM-DD format
     * handleChange(dateInfo): call parseDate, set date and dateString
     * handleDisable(): disable month button on calendar
-    * tileDisabled(date): receive as a prop, send to Calendar component. Tell whether day button should be 
+    * tileDisabled(date): receive as a prop, send to Calendar component. Tell whether day button should be disabled.
 * Category
   * attribute
     * category: Dropdown(list of category)
@@ -288,9 +288,26 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * data: category string
     * user: User
     * recom-tst-button: button
+    * lat: latitude of user location
+    * lng: longitude of user location
   * functions
-    * onGetAll(): get a taste based recommendation list on specific category
-    * onGetIFH(): get a taste based recommendation list on any category
+    * onGetAll(lat, lng): get a taste based recommendation list on specific category
+    * onGetIFH(lat, lng): get a taste based recommendation list on any category
+    * getGeoLocation(): get a location of the user
+    * recomHandler(): called when recom-tst-button is pushed, get a recommendation list
+* RecommendationLocation
+  * attribute
+    * recoms: list of recommendation
+    * id: id
+    * data: category string
+    * user: User
+    * recom-loc-button: button
+    * lat: latitude of user location
+    * lng: longitude of user location
+  * functions
+    * onGetAll(lat, lng): get a location based recommendation list on specific category
+    * getGeoLocation(): get a location of the user
+    * recomHandler(): called when recom-loc-button is pushed, get a recommendation list
 * ReviewDetail
   * loadReview(): Dispatch onGetReview() to get review information, and set ready state to true once it is done. Passed as props to modal components mounted inside ReviewDetail, so details of review could be reloaded.
   * deleteHandler(): Dispatch onDeleteReview() to delete review, and close this modal once it is done.
