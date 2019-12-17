@@ -254,11 +254,43 @@ This is a diagram of controller. All GET actions get data from corresponding mod
 ### Frontend design
 Diagram below represents frontend components, actions, and their relationships.
 
-
-### Backend design
-This is Django API for our application.
 <img src="https://user-images.githubusercontent.com/46083459/71002955-a2601800-2123-11ea-8b71-edadce50ee0e.png"> </img>
-arrow between RestaurantReview and ReviewPreview should point ReviewPreview
+
+* Introduce
+  * onLoad(): redirect user automatically if user is logged in already.
+
+* Signup
+  * Signup: Modal Trigger
+  * Submit: Button
+  * requestDict: Dictionary (consists of: id: String, password: String, passwordConfirm: String, nickname: String, age: Number, gender: Character)
+
+  * onSignup(): submit and create new user with given information.
+
+* Login
+  * Login: Modal Trigger
+  * dict: Dictionary (consists of id: String, password: String)
+
+  * onLogin(): log in with given information.
+
+* Main
+  * friendId: Number
+ 
+* Feed
+  * dict: Dictionary (consists of: friendId: Number, id: Number, author: String, menu: String, image: String, rating: Number, date: String, tag: array of Object, isMine: Boolean
+)
+  * onGetAll(): When friendId is -1, get all reviews of user.
+  * onGetFriendAll(): Get the all reviews of given friend.
+
+* RawCalendar
+  * dateString: String
+  * friendId: Number
+
+* ReviewPreview
+  * id: Number
+
+* PrivateRoute
+  * onLoad(): function
+
 * Signup
  description
 * RealCalendar
@@ -267,16 +299,6 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * review: list
   * function
     * isDisable(date): find whether there's a review in date. If exist, return false, else, return true
-* RawCalendar
-  * attribute
-    * date: Date
-    * dateString: YYYY-MM-DD format date
-    * friendId: id
-  * function
-    * parseDate(dateInfo): convert dateInfo to YYYY-MM-DD format
-    * handleChange(dateInfo): call parseDate, set date and dateString
-    * handleDisable(): disable month button on calendar
-    * tileDisabled(date): receive as a prop, send to Calendar component. Tell whether day button should be disabled.
 * Category
   * attribute
     * category: Dropdown(list of category)
@@ -375,6 +397,8 @@ SearchBox
     * DELETE_FRIEND: send `DELETE '/api/friends/${id}/'` to backend, get response, and clean user search result through reducer and dispatch GET_FRIENDS and GET_USER_INFO to update friends information.
     * GET_FRIEND_INFO: send `GET '/api/friends/${id}/'` to backend, get response, and store friend's information through reducer.
 
+### Backend design
+This is Django API for our application.
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | User | ``` api/signup/ ``` | X | Create new user | X | X |
