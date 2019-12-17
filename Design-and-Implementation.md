@@ -287,7 +287,7 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * id: id
     * data: category string
     * user: User
-    * recom-tst-button: button
+    * recom-tst-button: Modal Trigger button
     * lat: latitude of user location
     * lng: longitude of user location
   * functions
@@ -301,7 +301,7 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * id: id
     * data: category string
     * user: User
-    * recom-loc-button: button
+    * recom-loc-button: Modal Trigger button
     * lat: latitude of user location
     * lng: longitude of user location
   * functions
