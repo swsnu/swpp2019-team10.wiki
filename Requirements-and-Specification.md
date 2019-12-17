@@ -38,22 +38,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Acceptance test:
    * If user successfully filled out form, and press submit button, new account should be added to DB, user should be on introduce page.
 
-#### ~~`User Story #2 - SNS Connection`~~ <br/>
-> #### As a person who want to try our services with his old friends, <br/>
-> #### I want to share my experience with friends I know in other SNS. <br/>
-> #### So that I can keep sharing experience with other friends in new service. <br/>
-* Trigger: User click “with SNS” on register option.
-* Preconditions: User is in the sign up page.
-* Scenario:
-   1. User click button to sign up with SNS websites (Facebook, Instagram, Google, etc.)
-   2. User will sign up in those websites.
-   3. User will be redirected to our service’s homepage after being authenticated.
-* Exception: Those outer websites don’t send proper data.
-* Acceptance test:
-   * If user successfully logged-in and our service got authentication info from those websites, user should be redirected to their main page.
-   * If user can’t sign up through other services, user should be redirected back to sign up page.
-
-#### `User Story #3 - Create New Review` <br/>
+#### `User Story #2 - Create New Review` <br/>
 > #### As a person who has unique taste in food, <br/>
 > #### I want to submit my reviews. <br/>
 > #### So that I can get more believable recommendation about food or restaurants. <br/>
@@ -70,25 +55,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Acceptance test:
    * If everything is submitted, then add review pop up is closed, and posted review should be shown.
 
-#### ~~`User Story #4 - Create New Review using SNS`~~ <br/>
-> #### As a person who want to store their own food pictures in SNS in our service, <br/>
-> #### I want to keep my food pictures in SNS on our service too. <br/>
-> #### So that I can get all pictures accumulated in one place. <br/>
-* Trigger: User click “Upload”.
-* Preconditions: User is in the main page.
-* Scenario:
-   1. User click button to upload their pictures.
-   2. User will choose one of the options. 2) from SNS.
-   3. SNS website will provide share option. Our service will get info from it.
-   4. User inputs information of picture, and possibly a comment.
-   5. User press submit button.
-   6. User will be redirected to main, new food review will be shown there.
-* Exception: SNS website doesn’t respond
-* Acceptance test:
-   * If SNS connection is failed, user will be notified with error message, and redirected back to main page.
-   * If user complete form and press submit, website should show new review on main page.
-
-#### `User Story #5 - See Food Reviews in Feed` <br/>
+#### `User Story #3 - See Food Reviews in Feed` <br/>
 > #### As a person who want to look my list of meals, <br/>
 > #### I want to see my recent food reviews. <br/>
 > #### So that I can recall meals I've had. <br/>
@@ -102,7 +69,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user have submitted any review, the food list is shown.
    * If user have not submitted any review, then nothing is shown.
 
-#### `User Story #6 - See Food Reviews in Category` <br/>
+#### `User Story #4 - See Food Reviews in Category` <br/>
 > #### As a person who want to take a look at certain cuisine, <br/>
 > #### I want to see reviews of one category of food <br/>
 > #### So that I can choose ones I eat. <br/>
@@ -117,7 +84,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user have review of the category, the food list is shown.
    * If user have not submitted any review of the category, then nothing is shown.
 
-#### `User Story #7 - See Food Reviews in Calendar` <br/>
+#### `User Story #5 - See Food Reviews in Calendar` <br/>
 > #### As a person who want to look my list of meals, <br/>
 > #### I want to arrange my food reviews in calendar. <br/>
 > #### So that I can control my diet. <br/>
@@ -132,7 +99,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user have recorded at selected day, the food list is shown.
    * If user have not recorded any article at selected day, then nothing is shown.
 
-#### `User Story #8 - See Food Reviews in Map` <br/>
+#### `User Story #6 - See Food Reviews in Map` <br/>
 > #### As a person who tries to eat lunch in a strange place, <br/>
 > #### I want to get some recommended restaurant. <br/>
 > #### So that I can eat food at a restaurant that sells my favorite food. <br/>
@@ -149,7 +116,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user click the detail button, the more information about that review is shown.
    * If user move the marker, the restaurants in that location is shown.
 
-#### `User Story #9 - Recommendation before Deciding Specific Menu(I feel hunngry!)` <br/>
+#### `User Story #7 - Recommendation before Deciding Specific Menu(I feel hunngry!)` <br/>
 > #### As a person who think a lot about what to eat, <br/>
 > #### I want to get a recommendation about menu. <br/>
 > #### So that I can decide what I want to eat. <br/>
@@ -158,31 +125,12 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Scenario:
    1. User click “I feel hungry!” tab.
    2. Web service recommend menu based on user reviews.
-   ~~3. User can filter by type of food such as Korean, Western, Japanese, etc.~~
-   4. If user clicks one menu, user can see others' reviews of the specific menu.
+   3. If user clicks one menu, user can see others' reviews of the specific menu.
 * Exception: User didn’t post review of anything or posted very few reviews.
 * Acceptance test:
    * If user click “I feel hungry!”, menu recommendation should be shown.
-   * ~~The recommendation should both consider user’s and friend’s review and other’s review. (in case of Exception)~~
 
-#### ~~`User Story #10 - Recommendation of Recipe with Ordering System`~~ <br/>
-> #### As a person who doesn’t want to move a lot, <br/>
-> #### I want to find a recipe and buy ingredients at once. <br/>
-> #### So that I can reduce my energy to find ingredients and shop. <br/>
-* Trigger: User click “Food Article”.
-* Precondition: User is in the main page.
-* Scenario:	
-   1. User click “Food Article”.
-   2. User click “show recipe”.
-   3. recipes are shown.
-   4. user can choose recipe. 
-   5. If user clicks “buys ingredients”, then all ingredients are ordered.
-* Exception: User goes back to home page.
-* Acceptance test:
-   * If user click “show recipe”, then list of recipes should be shown.
-   * If user click “buy ingredients”, then all the ingredient should be ordered.
-
-#### `User Story #11 - Add New Friend` <br/>
+#### `User Story #8 - Add New Friend` <br/>
 > #### As a people who have similar taste in food, <br/>
 > #### We want to add each other as a friend. <br/>
 > #### So that we can see each other’s review and get more believable recommendation. <br/>
@@ -201,7 +149,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user add friends, in list of friends, added friend’s name must be shown.
    * Check back-end whether friend’s reviews are well analyzed too.
 
-#### `User Story #12 - Recommendation at Friend's Main Page` <br/>
+#### `User Story #9 - Recommendation at Friend's Main Page` <br/>
 > #### As a person who is tempted to try the food on friend’s feed, <br/>
 > #### I want to try the food my friend ate in some restaurant nearby. <br/>
 > #### So that I can enjoy having food experience my friend had. <br/>
@@ -218,21 +166,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user click “restaurants”, user will be given list of restaurants serving the food, and in a certain distance the user set.
    * If user click one of the restaurants in the list, user should be given detailed information to reach restaurant.
 
-#### ~~`User Story #13 - Helps`~~ <br/>
-> #### As a person who started to use our service, <br/>
-> #### I want to know how to use our web page. <br/>
-> #### So that I can enjoy the service. <br/>
-* Trigger: User click “Helps button” in the my-page.
-* Precondition: User is logged-in, User is in the my-page.
-* Scenario:
-   1. User click “Helps button”
-   2. User can see how to use our service composed by pictures or video.
-* Exception: 
-* Acceptance test:
-   * If user click the helps button, the first one of pictures appears. User can flip through the pictures. (If we make how to use by pictures)
-   * If user click the helps button, the playable video appears. (If we make by video)
-
-#### `User Story #14 - Recommendation by Location` <br/>
+#### `User Story #10 - Recommendation by Location` <br/>
 > #### As a person who finds restaurant nearby selling review's menu, <br/>
 > #### I want to get a recommendation about menu. <br/>
 > #### So that I can decide what I want to eat. <br/>
@@ -241,8 +175,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Scenario:
    1. User click “Get Recommendation” button and then "Recommendation by Location" button.
    2. Web service recommend menu based on user reviews' rating within 1 kilometer.
-   ~~3. User can filter by type of food such as Korean, Western, Japanese, etc.~~
-   4. If user clicks one menu, user can see others' reviews of the specific menu.
+   3. If user clicks one menu, user can see others' reviews of the specific menu.
 * Exception: User didn’t post review of anything or posted very few reviews.
 * Acceptance test:
    * If user click “Get Recommendation” and "Recommendation by Location", menu recommendation should be shown.
@@ -256,8 +189,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Scenario:
    1. User click “Get Recommendation” button and then "Recommendation by Taste" button.
    2. Web service recommend menu based on user reviews and taste within 10 kilometer.
-   ~~3. User can filter by type of food such as Korean, Western, Japanese, etc.~~
-   4. If user clicks one menu, user can see others' reviews of the specific menu.
+   3. If user clicks one menu, user can see others' reviews of the specific menu.
 * Exception: User didn’t post review of anything or posted very few reviews.
 * Acceptance test:
    * If user click “Get Recommendation” and "Recommendation by Taste", menu recommendation should be shown.
