@@ -331,10 +331,57 @@ Diagram below represents frontend components, actions, and their relationships.
      * getInfo: Function to get place info including place id, place's name, latitude, longitude to this.
      * mapInstance: Google map's instance. Used as api functions' arguments.
      * mapApi: Google map's API class. API functions are mapped in the class.
-SearchBox
+* SearchBox
    * functions
-    * onPlacesChanged(): When user searched keyword with SearchBox, places information is retrived and filtered. Markers will be placed with this function. Also map's bounds are adjusted based on places.
+     * onPlacesChanged(): When user searched keyword with SearchBox, places information is retrived and filtered. Markers will be placed with this function. Also map's bounds are adjusted based on places.
 
+ * FriendList
+   * attributes
+     * redirect-to-friend-main-dropdown: redirect to selected friend's main page
+     * handleChange(): if user select him/herself, then redirect to main page, else if user select his/her friend, redirect to friend's main page
+
+   * actions
+     * onGetFriends(): Dispatch Action GET_FRIENDS, get all ids and nicknames of friends
+
+ * FriendSearch
+   * attributes
+     * add-friend-button: Dispatch onAddFriend() to add friend to user's friend list
+     * searchUserHandler(): Dispatch onSearchUsers() to search users whose nickname starts with searching keyword 
+
+   * actions
+     * onSearchUsers: Dispatch Action SEARCH_USERS, get all ids and nicknames of users whose nickname starts with prefix
+     * onAddFriend: Dispatch Action ADD_FRIEND, add new friend id to user's friend id list
+
+ * Recommendation
+   * attributes
+     * data: review's category data (to RecommendLocation, RecommendTag)
+     * id: review's id (to RecommendLocation, RecommendTag)
+     * recom-modal-trigger-button: redirect to recommendation modal
+     * close-recom-modal-button: redirect to review detail modal
+     * onClose(): close modal and redirect to previous modal
+
+ * Myinfo
+   * actions
+     * onGetFriend(): Dispatch Action GET_FRIEND_INFO to show friend's info if friend
+
+ * RestaurantReview
+   * attributes
+     * res-list-button: call clickHandler() to call onGetAll()
+     * clickHandler(): Dispatch onGetAll() to get all review list of restaurant
+     * res-list-close-button: redirect to previous modal
+     * id: Number,
+     * author: String.
+     * menu: String,
+     * image: String,
+     * restaurant: String,
+     * content: String,
+     * rating: Number,
+     * date: String,
+     * tag: array of Object,
+     * isMine: Boolean
+
+   * actions
+     * onGetAll(): Dispatch Action GET_RESTAURANT_REVIEWS to show review list of restaurant
 
 * Action_User
   * actions
