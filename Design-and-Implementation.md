@@ -267,6 +267,16 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * review: list
   * function
     * isDisable(date): find whether there's a review in date. If exist, return false, else, return true
+* RawCalendar
+  * attribute
+    * date: Date
+    * dateString: YYYY-MM-DD format date
+    * friendId: id
+  * function
+    * parseDate(dateInfo): convert dateInfo to YYYY-MM-DD format
+    * handleChange(dateInfo): call parseDate, set date and dateString
+    * handleDisable(): disable month button on calendar
+    * tileDisabled(date): receive as a prop, send to Calendar component. Tell whether day button should be 
 * Category
   * attribute
     * category: Dropdown(list of category)
