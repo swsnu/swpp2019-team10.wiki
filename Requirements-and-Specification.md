@@ -88,9 +88,23 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If SNS connection is failed, user will be notified with error message, and redirected back to main page.
    * If user complete form and press submit, website should show new review on main page.
 
-#### `User Story #5 - See Food Reviews in Calendar` <br/>
+#### `User Story #5 - See Food Reviews in Feed` <br/>
 > #### As a person who want to look my list of meals, <br/>
-> #### I want to arrange my food record in calendar. <br/>
+> #### I want to see my recent food reviews. <br/>
+> #### So that I can recall meals I've had. <br/>
+* Trigger: User click “Feed tab” in the main page.
+* Precondition: User is in the main page
+* Scenario:
+   1. User click “Feed tab”
+   3. User can see all the meal information by themselves.
+* Exception:
+* Acceptance test:
+   * If user have submitted any review, the food list is shown.
+   * If user have not submitted any review, then nothing is shown.
+
+#### `User Story #6 - See Food Reviews in Calendar` <br/>
+> #### As a person who want to look my list of meals, <br/>
+> #### I want to arrange my food reviews in calendar. <br/>
 > #### So that I can control my diet. <br/>
 * Trigger: User click “Calendar tab” in the main page.
 * Precondition: User is in the main page
@@ -103,7 +117,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user have recorded at selected day, the food list is shown.
    * If user have not recorded any article at selected day, then nothing is shown.
 
-#### `User Story #6 - See Food Reviews in Map` <br/>
+#### `User Story #7 - See Food Reviews in Map` <br/>
 > #### As a person who tries to eat lunch in a strange place, <br/>
 > #### I want to get some recommended restaurant. <br/>
 > #### So that I can eat food at a restaurant that sells my favorite food. <br/>
@@ -120,7 +134,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user click the detail button, the more information about that review is shown.
    * If user move the marker, the restaurants in that location is shown.
 
-#### `User Story #7 - Recommendation before Deciding Specific Menu(I feel hunngry!)` <br/>
+#### `User Story #8 - Recommendation before Deciding Specific Menu(I feel hunngry!)` <br/>
 > #### As a person who think a lot about what to eat, <br/>
 > #### I want to get a recommendation about menu. <br/>
 > #### So that I can decide what I want to eat. <br/>
@@ -136,7 +150,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user click “I feel hungry!”, menu recommendation should be shown.
    * ~~The recommendation should both consider user’s and friend’s review and other’s review. (in case of Exception)~~
 
-#### ~~`User Story #8 - Recommendation of Recipe with Ordering System`~~ <br/>
+#### ~~`User Story #9 - Recommendation of Recipe with Ordering System`~~ <br/>
 > #### As a person who doesn’t want to move a lot, <br/>
 > #### I want to find a recipe and buy ingredients at once. <br/>
 > #### So that I can reduce my energy to find ingredients and shop. <br/>
@@ -153,7 +167,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user click “show recipe”, then list of recipes should be shown.
    * If user click “buy ingredients”, then all the ingredient should be ordered.
 
-#### `User Story #9 - Add New Friend` <br/>
+#### `User Story #10 - Add New Friend` <br/>
 > #### As a people who have similar taste in food, <br/>
 > #### We want to add each other as a friend. <br/>
 > #### So that we can see each other’s review and get more believable recommendation. <br/>
@@ -172,7 +186,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user add friends, in list of friends, added friend’s name must be shown.
    * Check back-end whether friend’s reviews are well analyzed too.
 
-#### `User Story #10 - Recommendation at Friend's Main Page` <br/>
+#### `User Story #11 - Recommendation at Friend's Main Page` <br/>
 > #### As a person who is tempted to try the food on friend’s feed, <br/>
 > #### I want to try the food my friend ate in some restaurant nearby. <br/>
 > #### So that I can enjoy having food experience my friend had. <br/>
@@ -189,7 +203,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user click “restaurants”, user will be given list of restaurants serving the food, and in a certain distance the user set.
    * If user click one of the restaurants in the list, user should be given detailed information to reach restaurant.
 
-#### ~~`User Story #11 - Helps`~~ <br/>
+#### ~~`User Story #12 - Helps`~~ <br/>
 > #### As a person who started to use our service, <br/>
 > #### I want to know how to use our web page. <br/>
 > #### So that I can enjoy the service. <br/>
@@ -203,7 +217,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
    * If user click the helps button, the first one of pictures appears. User can flip through the pictures. (If we make how to use by pictures)
    * If user click the helps button, the playable video appears. (If we make by video)
 
-#### `User Story #12 - Recommendation by Location` <br/>
+#### `User Story #13 - Recommendation by Location` <br/>
 > #### As a person who finds restaurant nearby selling review's menu, <br/>
 > #### I want to get a recommendation about menu. <br/>
 > #### So that I can decide what I want to eat. <br/>
@@ -218,7 +232,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Acceptance test:
    * If user click “Get Recommendation” and "Recommendation by Location", menu recommendation should be shown.
 
-#### `User Story #13 - Recommendation by Taste` <br/>
+#### `User Story #14 - Recommendation by Taste` <br/>
 > #### As a person who finds restaurant selling review's menu, <br/>
 > #### I want to get a recommendation about menu. <br/>
 > #### So that I can decide what I want to eat. <br/>
