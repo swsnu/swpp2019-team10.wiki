@@ -95,6 +95,15 @@ Images:
    * When no user is found, notifty it.
 
 #### 8 I Feel Hungry Modal
+* User can see recommendation of restaurants with in 10km range from user's location, based on taste
+* send request to ```api/recomfsh/:coordinate_val/``` , gets list of restaurants
+* In left side of the Modal, there's a bar graph showing user's taste.
+* When user click Back button…
+  * Recommendation Taste  Modal is closed
+* When user click one of the restaurant...
+  * Restaurant Review Modal is opened
+* When user's mouse cursor points one of the bar in the graph
+  * value of the bar is shown
 #### 9 FormReview Modal (Add Mode)
 * User can upload new review
 * Food Image, Food Category, Food Name, Rating, Content, Restaurant are essential input.
@@ -155,9 +164,30 @@ Images:
 * When user click Recommendation by Taste button...
   * Recommendation Taste Modal is opened
 #### 13 Recommendation Location Modal
-
+* User can see recommendation of restaurants with in 1km range from user's location
+* send request to ```api/review/:review_id/recomloc/:coordinate_val/``` , gets list of restaurants
+* In left side of the Modal, Google Map is shown
+* When user click Back button…
+  * Recommendation Location  Modal is closed
+* When user click one of the restaurant...
+  * Restaurant Review Modal is opened
 #### 14 Recommendation Taste Modal
+* User can see recommendation of restaurants with in 10km range from user's location, based on taste
+* send request to ```api/review/:review_id/recomtst/:coordinate_val/``` , gets list of restaurants
+* In left side of the Modal, there's a bar graph showing user's taste.
+* When user click Back button…
+  * Recommendation Taste  Modal is closed
+* When user click one of the restaurant...
+  * Restaurant Review Modal is opened
+* When user's mouse cursor points one of the bar in the graph
+  * value of the bar is shown
 #### 15 Restaurant Review Modal
+* User can see list of reviews in specific restaurant
+* When user click Back button…
+  * Restaurant Review Modal is closed
+* When user click one of the review...
+  * Review Detail Modal is opened
+
 
 #### 5. ~~Upload page(/main/upload) (#9)~~
 * User can upload new review
