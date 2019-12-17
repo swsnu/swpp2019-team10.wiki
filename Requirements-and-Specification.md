@@ -211,7 +211,7 @@ Those two competitors share the blind spot that users cannot feel the utility in
 * Precondition: User is in the review detail modal.
 * Scenario:
    1. User click “Get Recommendation” button and then "Recommendation by Location" button.
-   2. Web service recommend menu based on user reviews within 1 kilometer.
+   2. Web service recommend menu based on user reviews' rating within 1 kilometer.
    ~~3. User can filter by type of food such as Korean, Western, Japanese, etc.~~
    4. If user clicks one menu, user can see others' reviews of the specific menu.
 * Exception: User didn’t post review of anything or posted very few reviews.
