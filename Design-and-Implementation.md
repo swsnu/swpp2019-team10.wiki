@@ -292,7 +292,6 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * onGetAll(): get a taste based recommendation list on specific category
     * onGetIFH(): get a taste based recommendation list on any category
 * ReviewDetail
-  * parseTagName(): Parse tag array to create html for tag lists
   * loadReview(): Dispatch onGetReview() to get review information, and set ready state to true once it is done. Passed as props to modal components mounted inside ReviewDetail, so details of review could be reloaded.
   * deleteHandler(): Dispatch onDeleteReview() to delete review, and close this modal once it is done.
   * marker: When this props is set, marker is displayed on given latitude and longitude. Passed to GoogleMap as props.
@@ -301,8 +300,6 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * onGetReview(): Dispatch Action GET_REVIEW, get review data and store it through reducer. Called when modal is opened or modal inside ReviewDetail is closed.
     * onDeleteReview(): Dispatch Action DELETE_REVIEW, delete current review. Called when delete button is clicked.
 * ReviewLocation
-  * getDistance(): Get distance on the Earth from latitudes and longitudes.
-  * getGeolocation(): Get current geolocation information with global function. set location related states once it is done. if it fails default coordinate to 0, 0.
   * getInfo(): Get coordinate of marker and set state with it. Function to be passed to GoogleMap as props.
   * marker: When this props is set, marker is displayed on given latitude and longitude. Passed to GoogleMap as props.
   * center: Map's center position. Marker's default position is set to center position. Consists of latitude and longitude. Passed to GoogleMap as props.
@@ -311,10 +308,8 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
  * FormReview
    * editContentHandler(): Retrive review data from component state, and dispatch onEditReview() to edit review. Once action is finished, close modal.
    * postContentHandler(): Retrive review data from component state, and dispatch onPostReview() to post review. Once action is finished, close modal.
-   * getGeolocation(): Get current geolocation information with global function. set location related states once it is done. if it fails default coordinate to 0, 0.
    * getInfo(): for 'ADD' mode. Get place API data from google map and set state with it. Google place ID and restaurant name, latitude, longitude is retrived. Passed as props to GoogleMap.
-   * handleCategory(): Handler for dropdown action. Set category state value when category is selected.
-   * search: When this props is set, SearchBox is enabled in GoogleMap.
+   * search: Props passed to GoogleMap. Enable SearchBox in GoogleMap.
    * center: Map's center position. Marker's default position is set to center position. Consists of latitude and longitude. Passed to GoogleMap as props.
    * actions
      * onPostReview(): Dispatch Action POST_REVIEW, post review data through backend API and store it through reducer. Called when submit button is active and clicked, and modal is on 'ADD' mode.
@@ -326,7 +321,6 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
    * mapApi: Google map's API class. API functions are mapped in the class. Passed as argument to SearchBox
 SearchBox
    * onPlacesChanged(): When user searched keyword with searchbox, places information is retrived and filtered. Markers will be placed with this function. Also map's bounds are adjusted based on places.
-   * clearSearchBox(): When search result is displayed, if user clicks input field again, input will be cleared with this function.
 
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
