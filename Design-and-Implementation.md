@@ -309,33 +309,46 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
     * getGeoLocation(): get a location of the user
     * recomHandler(): called when recom-loc-button is pushed, get a recommendation list
 * ReviewDetail
-  * loadReview(): Dispatch onGetReview() to get review information, and set ready state to true once it is done. Passed as props to modal components mounted inside ReviewDetail, so details of review could be reloaded.
-  * deleteHandler(): Dispatch onDeleteReview() to delete review, and close this modal once it is done.
-  * marker: When this props is set, marker is displayed on given latitude and longitude. Passed to GoogleMap as props.
-  * center: Map's center position. Marker's default position is set to center position. Consists of latitude and longitude. Passed to GoogleMap as props.
-  * actions
-    * onGetReview(): Dispatch Action GET_REVIEW, get review data and store it through reducer. Called when modal is opened or modal inside ReviewDetail is closed.
-    * onDeleteReview(): Dispatch Action DELETE_REVIEW, delete current review. Called when delete button is clicked.
+  * attribute
+    * marker: show marker on given position
+    * center: latitude and longitude
+  * functions
+    * onGetReview(id): Dispatch Action GET_REVIEW, get review data and store it through reducer. Called when modal is opened or modal inside ReviewDetail is closed.
+    * onDeleteReview(id): Dispatch Action DELETE_REVIEW, delete current review. Called when delete button is clicked.
+    * loadReview(): Dispatch onGetReview() to get review information, and set ready state to true once it is done. Passed as props to modal components mounted inside ReviewDetail, so details of review could be reloaded.
+    * deleteHandler(): Dispatch onDeleteReview() to delete review, and close this modal once it is done.
 * ReviewLocation
-  * getInfo(): Get coordinate of marker and set state with it. Function to be passed to GoogleMap as props.
-  * marker: When this props is set, marker is displayed on given latitude and longitude. Passed to GoogleMap as props.
-  * center: Map's center position. Marker's default position is set to center position. Consists of latitude and longitude. Passed to GoogleMap as props.
-  * draggable: When this props is set, marker is draggable. Marker's new position will be notified to this component with getInfo() function. Passed to GoogleMap as props.
-  * restaurants: List of restaurants that are reviewed in given area. Passed to GoogleMap as props, so that markers could be displayed on restaurants' position. 
+  * attribute
+    * id: Number,
+    * author: String.
+    * menu: String,
+    * image: String,
+    * restaurant: String,
+    * content: String,
+    * rating: Number,
+    * date: String,
+    * tag: array of Object,
+    * isMine: Boolean
+    * marker: show marker on given position
+    * center: latitude and longitude
+    * draggable: Marker is draggable. Marker's new position will be notified to this component with getInfo() function.
+    * getInfo: function. Get marker's new position from GoogleMap.
+    * restaurants: Array of restaurants that are reviewed in given area.
  * FormReview
-   * editContentHandler(): Retrive review data from component state, and dispatch onEditReview() to edit review. Once action is finished, close modal.
-   * postContentHandler(): Retrive review data from component state, and dispatch onPostReview() to post review. Once action is finished, close modal.
-   * getInfo(): for 'ADD' mode. Get place API data from google map and set state with it. Google place ID and restaurant name, latitude, longitude is retrived. Passed as props to GoogleMap.
-   * search: Props passed to GoogleMap. Enable SearchBox in GoogleMap.
-   * center: Map's center position. Marker's default position is set to center position. Consists of latitude and longitude. Passed to GoogleMap as props.
+   * attribute
+     * search: Props passed to GoogleMap. Enable SearchBox in GoogleMap.
+     * center: Map's center position. Marker's default position is set to center position. Consists of latitude and longitude. Passed to GoogleMap as props.
+     * getInfo: funtion. Get place api information from GoogleMap.
    * actions
      * onPostReview(): Dispatch Action POST_REVIEW, post review data through backend API and store it through reducer. Called when submit button is active and clicked, and modal is on 'ADD' mode.
      * onEditReview(): Dispatch Action EDIT_REVIEW, edit review data through backend API and store it through reducer. Called when submit button is active and clicked, and modal is on 'EDIT' mode.
+     * editContentHandler(): Retrive review data from component state, and dispatch onEditReview() to edit review. Once action is finished, close modal.
+     * postContentHandler(): Retrive review data from component state, and dispatch onPostReview() to post review. Once action is finished, close modal.
  * GoogleMap
-   * apiHasLoaded(): Once google api is loaded. This function is called. Store API class and map instance into state.
-   * setPlace(): When place is selected, call getInfo with place datas, including place id, place's name, latitude, longitude. Passed to SearchBox as props, so search result could be passed to GoogleMap.
-   * mapInstance: Google map's instance. Used as api functions' arguments. Passed as argument to SearchBox
-   * mapApi: Google map's API class. API functions are mapped in the class. Passed as argument to SearchBox
+   * attribute
+     * getInfo: Function to get place info including place id, place's name, latitude, longitude to this.
+     * mapInstance: Google map's instance. Used as api functions' arguments.
+     * mapApi: Google map's API class. API functions are mapped in the class.
 SearchBox
    * onPlacesChanged(): When user searched keyword with searchbox, places information is retrived and filtered. Markers will be placed with this function. Also map's bounds are adjusted based on places.
 
