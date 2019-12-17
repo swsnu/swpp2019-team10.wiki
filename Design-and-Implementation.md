@@ -399,6 +399,7 @@ SearchBox
 
 ### Backend design
 This is Django API for our application.
+
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | User | ``` api/signup/ ``` | X | Create new user | X | X |
