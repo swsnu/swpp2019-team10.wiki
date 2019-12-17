@@ -39,7 +39,7 @@ Images:
   * open `Login` Modal
  * when user clicks Signup button...
   * open `Signup` Modal
- * when user clicks how/why/what tab, scroll down automatically to proper location of page. 
+ * when user clicks how/why/what tab, scroll down automatically to proper location of page.
 
 #### 2. Signup Modal
 * User can register new account
@@ -134,7 +134,7 @@ Images:
     * Close FormReview Modal
   * Else…
     * Button is disabled.
- 
+
 #### 11 ReviewDetail Modal
 * User can read review in detail
 * Author, date, food name and category is displayed in header.
@@ -168,7 +168,7 @@ Images:
 * User can read review in detail
 * Detailed information of review is shown
 * When user click Back button…
-  * Go to /main page 
+  * Go to /main page
 * When user click Get Recommendation button…
   * Go to /recommendation page
   * Relevant information is passed to recommendation page
@@ -197,7 +197,7 @@ Images:
   * When user click Get Recommendation…
      * User will be moved to restaurant recommendation page (#12-1) for the corresponding food
 
-#### 8. Friend’s review page(/profile/:id) (#14) 
+#### 8. Friend’s review page(/profile/:id) (#14)
 * User can see friend’s reviews in most recent order
 * Review list works like main page
 * Home button is shown instead of Logout button.
@@ -224,6 +224,7 @@ This is Django API for our application.
 | | ``` api/signin/ ``` | X | Log in | X | X |
 | | ``` api/signout/ ``` | Log out | X | X | X |
 | | ``` api/ ``` | Get user info | X | Edit user info | X |
+| | ``` api/search_user/:nickname/ ``` | Find users' nickname starting with nickname | X | X | X |
 | | ``` api/friend/ ``` | Get friend list | Add new friend | X | X |
 | | ``` api/friend/:friend_id/ ``` | Get specified friend | X | X | Delete specified friend |
 | Review | ``` api/review/ ``` | Get review list | Create new review | X | X |
@@ -237,81 +238,167 @@ This is Django API for our application.
 | | ```api/recomifh/:coordinate_val/``` | Get taste-based recommendation list on any category, in 10km range from coordinate_val | X | X | X |
 
 
-``` api/signup/ ```
+#### ``` api/signup/ ```
 - POST
-   * require json ``` {"username":string, "password":string, "nickname":string} ```
-   * additional json ``` {"phone_number":string, "age":int, "gender":string} ```
+   * require json : ``` {"username": string, "password": string, "nickname": string} ```
+   * (additional) json : ``` {"phone_number": string, "age": int, "gender": string} ```
+   * return json : ``` {"id": id, "username": string, "phone_number": string, "age": int, "gender": string, "number_of_reviews": int, "number_of_friends": int, "nickname": string} ```
+   * KeyError : status 400
+   * Success : status 201
+- NotAllowedMethod : status 405
 
-``` api/signup_dupcheck/ ```
+#### ``` api/signup_dupcheck/ ```
 - POST
-   * require json ``` {"username":string, "nickname": string} ```
+   * require json : ``` {"useraname": string, "nickname": string} ```
+   * return json : ``` {"id": id, "id2": id} ```
+   * KeyError : status 400
+   * Success : status 200
+- NotAllowedMethod : status 405
 
-``` api/signup/:profile_id/image/ ```
+#### ``` api/signup/:profile_id/image/ ```
 - POST
-   * require multipart/form-data ``` "profile_pic":file ```
+   * require multipart/form-data : ``` "profile_pic": file ```
+   * return json : ``` {"username": string, "phone_number": string, "age": int, "gender": string, "number_of_reviews": int, "number_of_friends": int, "nickname": string} ```
+   * FileError : status 400
+   * Success : status 201
+- NotAllowedMethod : status 405
 
-``` api/signin/ ```
+#### ``` api/signin/ ```
 - POST
-   * require json ``` {"username":string, "password":string} ```
+   * require json :  ``` {"username": string, "password": string} ```
+   * KeyError : status 400
+   * Success : status 204
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
 
-``` api/signout/ ```
+#### ``` api/signout/ ```
 - GET
-   * return json ``` {} ```
+   * Success : status 204
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
 
-``` api/user/ ```
+#### ``` api/ ```
 - GET
-   * return json ``` {"username":string, "phone_number":string, "age":int, "gender":string, "profile_pic":path of image, "number_of_reviews":int, "number_of_friends":int, "nickname":string, "taste": dict} ```
+   * return json response : ``` {"username": string, "phone_number": string, "age": int, "gender": string, "number_of_reviews": int, "number_of_friends": int, "nickname": string, "taste": dict} ```
+   * (additional) json : ``` {"profile_pic": string} ```
+   * Success : status 200
 - PUT
-   * additional json ``` {"phone_number":string, "age":int, "gender":string, "nickname":string} ```
+   * (additional) json : ``` {"phone_number": string, "age": int, "gender": string, "nickname": string} ```
+   * return json : ``` {"username": string, "phone_number": string, "age": int, "gender": string, "number_of_reviews": int, "number_of_friends": int, "nickname": string, "taste": dict} ```
+   * KeyError : status 400
+   * Success : status 201
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
 
-``` api/friend/ ```
+#### ``` api/friend/ ```
 - GET
-   * return json ``` {"friends_list":(friend_id:int, friend_nickname:string) list} ```
+   * return json list : each element: ``` {"id": int, "nickname": string} ```
+   * Success : status 200
 - POST
-   * require json ``` {"id":int} ```
+   * require json : ``` {"id": int} ```
+   * return json list : each element: ``` {"nickname": string} ```
+   * KeyError : status 400
+   * Success : status 204
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
 
-``` api/friend/:friend_id/ ```
+#### ``` api/friend/:friend_id/ ```
 - GET
-   * return json ``` {"username":string, "phone_number":string, "age":int, "gender":string, "number_of_reviews":int, "number_of_friends":int, "nickname":string} ```
+   * return json response : ``` {"username": string, "phone_number": string, "age": int, "gender": string, "number_of_reviews": int, "number_of_friends": int, "nickname": string} ```
+   * (additional) json : ``` {"profile_pic": string} ```
+   * NotFound : status 404
+   * Success : status 200
 - DELETE
-   * require json ``` {} ```
+   * NotFound : status 404
+   * Success : status 204
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
 
-``` api/review/ ```
+#### ``` api/search_user/:nickname ```
 - GET
-   * return json list: each element: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
+  * return json list : each element: ``` {"id": int, "nickname": string} ```
+  * Success : status 200
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
+
+#### ``` api/review/ ```
+- GET
+   * return json list : each element: ``` {'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': string, 'longitude': float, 'latitude': float} ```
+   * Success : status 200
 - POST
-   * require json: ```{'restaurant_name': string, 'menu_name': string, 'content': string, 'rating': float, 'category': string, 'placeid': id, 'longitude': float, 'latitude': float}```
-   * return json: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
+   * require json : ``` {'restaurant_name': string, 'menu_name': string, 'content': string, 'rating': float, 'category': string, 'placeid': string, 'longitude': float, 'latitude': float} ```
+   * return json : ``` {'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': string, 'longitude': float, 'latitude': float} ```
+   * KeyError : status 400
+   * Success : status 201
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
 
-``` api/review/:review_id/ ```
+#### ``` api/review/:review_id/ ```
 - GET
-   * return json response ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
+   * return json response : ``` {'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': string, 'longitude': float, 'latitude': float} ```
+   * Success : status 200
 - PUT
-   * require json ```{'restaurant_name': string, 'menu_name': string, 'content': string, 'rating': float, 'category': string, 'placeid': id, 'longitude': float, 'latitude': float}```
-   * return json ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
+   * require json : ``` {'restaurant_name': string, 'menu_name': string, 'content': string, 'rating': float, 'category': string, 'placeid': string, 'longitude': float, 'latitude': float} ```
+   * return json : ``` {'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': string, 'longitude': float, 'latitude': float} ```
+   * NotFound : status 404
+   * Forbidden : status 403
+   * KeyError : status 400
+   * Success : status 200
+- DELETE
+   * NotFound : status 404
+   * Forbidden : status 403
+   * Success : status 204
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
 
-``` api/review/:review_id/image/ ```
+#### ``` api/review/:review_id/image/ ```
 - POST
-   * require multipart/form-data `"image":file`
-   * return json: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
+   * require multipart/form-data : ``` "image": file ```
+   * return json : ``` {'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': string, 'longitude': float, 'latitude': float} ```
+   * FileError : status 400
+   * Success : status 201
+- AuthenticateError : status 401
+- NotFound : status 404
+- Forbidden : status 403
+- NotAllowedMethod : status 405
 
-``` api/friend/:friend_id/review/ ```
+#### ``` api/friend/:friend_id/review/ ```
 - GET
-   * return json list: each element: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
+   * return json list : each element: ``` {'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': string, 'longitude': float, 'latitude': float} ```
+   * Success : status 200
+- AuthenticateError : status 401
+- NotFound : status 404
+- Forbidden : status 403
+- NotAllowedMethod : status 405
 
-``` api/friend/:friend_id/review/:review_id ```
-- GET
-   * return json response: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
 
-``` api/restaurant/:restaurant_id/ ```
+#### ``` api/friend/:friend_id/review/:review_id ```
 - GET
-   * return json list: each element: ```{ 'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': place_id, 'longitude': float, 'latitude': float, }```
+   * return json response : ``` {'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': string, 'longitude': float, 'latitude': float} ```
+   * NotFound : status 404
+   * Forbidden : status 403
+   * Success : status 200
+- AuthenticateError : status 401
+- NotFound : status 404
+- Forbidden : status 403
+- NotAllowedMethod : status 405
 
-```api/review/:review_id/recomloc/:coordinate_val/```
-```api/review/:review_id/recomtst/:coordinate_val/```
-```api/recomifh/:coordinate_val/```
+#### ``` api/restaurant/:restaurant_id/ ```
 - GET
-   * return json list: each element: ```{ 'id': id, 'name': string, 'longitude': float, 'latitude': float, 'rating': float, 'my_rating': float, 'other_rating': float }```
+   * return json list : each element: ``` {'id': id, 'author': string, 'restaurant': string, 'menu': string, 'content': string, 'rating': float, 'image': string, 'date': date("%Y-%m-%d"), 'tag': list_of_string, 'category': string, 'placeid': string, 'longitude': float, 'latitude': float} ```
+   * Success : status 200
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
+
+#### ```api/review/:review_id/recomloc/:coordinate_val/```
+#### ```api/review/:review_id/recomtst/:coordinate_val/```
+#### ```api/recomifh/:coordinate_val/```
+- GET
+   * return json list : each element: ``` {'id': id, 'name': string, 'longitude': float, 'latitude': float, 'rating': float, 'my_rating': float, 'other_rating': float} ```
+   * Success : status 200
+- AuthenticateError : status 401
+- NotAllowedMethod : status 405
+
 
 Date format should be `YYYY-MM-DD` (Leading zero must be included)
 
@@ -336,12 +423,12 @@ Date format should be `YYYY-MM-DD` (Leading zero must be included)
 | CSS | | 3 | 5, 6 | | |
 ***
 ## Testing Plan
-We have very tight schedule of each sprint of project. Saving time is very important. Therefore, we decided to use BDD(Behavior-Driven-Design) rather than TDD(Test-Driven-Design) because TDD tends to take more time than BDD. Because TDD tends to reduce more bugs than BDD, we will be careful when writing code to offset such shortcomings. We will make our code coverage up to 80%.	
+We have very tight schedule of each sprint of project. Saving time is very important. Therefore, we decided to use BDD(Behavior-Driven-Design) rather than TDD(Test-Driven-Design) because TDD tends to take more time than BDD. Because TDD tends to reduce more bugs than BDD, we will be careful when writing code to offset such shortcomings. We will make our code coverage up to 80%.
 ### Unit test
 Every unit in our service will be tested by following tools
-* React, Redux	
-  * Jest: Javascript test framework. Jest have intuitive grammar and good mock module such as `jest.fn` and `jest.spyOn`. Especially, we can explain about test using `describe` and `it` statement which makes code legibility better.	
-* Django	
+* React, Redux
+  * Jest: Javascript test framework. Jest have intuitive grammar and good mock module such as `jest.fn` and `jest.spyOn`. Especially, we can explain about test using `describe` and `it` statement which makes code legibility better.
+* Django
   * python.unittest: python test framework. We chose python.unittest because it has intuitive grammar, so it is easy to write a test without bugs. django.test package will also help us.
 ### Functional test
 * Frontend will be tested using jest and enzyme. Each feature will be tested based on user story scenario. Mock  will be used to replicate interaction with backend.
