@@ -312,6 +312,7 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
   * attribute
     * marker: show marker on given position
     * center: latitude and longitude
+    * onClose: function. when inner modal is closed, this function is called to refresh review data
   * functions
     * onGetReview(id): Dispatch Action GET_REVIEW, get review data and store it through reducer. Called when modal is opened or modal inside ReviewDetail is closed.
     * onDeleteReview(id): Dispatch Action DELETE_REVIEW, delete current review. Called when delete button is clicked.
@@ -350,7 +351,7 @@ arrow between RestaurantReview and ReviewPreview should point ReviewPreview
      * mapInstance: Google map's instance. Used as api functions' arguments.
      * mapApi: Google map's API class. API functions are mapped in the class.
 SearchBox
-   * onPlacesChanged(): When user searched keyword with searchbox, places information is retrived and filtered. Markers will be placed with this function. Also map's bounds are adjusted based on places.
+   * onPlacesChanged(): When user searched keyword with SearchBox, places information is retrived and filtered. Markers will be placed with this function. Also map's bounds are adjusted based on places.
 
 | Model | API | GET | POST | PUT | DELETE |
 | :--- | :--- | :--- | :--- | :--- | :--- |
