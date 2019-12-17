@@ -184,7 +184,11 @@ This is Django API for our application.
 | | ``` api/review/:review_id/image/ ``` | X | Add review image | X | X |
 |  | ``` api/friend/:friend_id/review/ ``` | Get friend's review list | X | X | X |
 | | ``` api/friend/:friend_id/review/:review_id/ ``` | Get friend's specified review | X | X | X |
-| Restaurant | ``` api/restaurant/ ``` | Get restaurant recommendation list | X | X | X |
+| Restaurant | ``` api/restaurant/:restaurant_id/ ``` | Get restaurant review list | X | X | X |
+| Recommendation | ```review/:review_id/recomloc/:coordinate_val/``` | Get location-based recommendation list on specific category, in 1km range from coordinate_val | X | X | X |
+| | ```review/:review_id/recomtst/:coordinate_val/``` | Get taste-based recommendation list on specific category, in 10km range from coordinate_val | X | X | X |
+| | ```recomifh/:coordinate_val/``` | Get taste-based recommendation list on any category, in 10km range from coordinate_val | X | X | X |
+
 
 ``` api/signup/ ```
 - POST
