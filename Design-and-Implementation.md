@@ -188,60 +188,6 @@ Images:
 * When user click one of the review...
   * Review Detail Modal is opened
 
-
-#### 5. ~~Upload page(/main/upload) (#9)~~
-* User can upload new review
-* Food Image, Food Name, Rating are essential inputs
-* Comment is an optional input.
-* When user click Back button…
-  * Go to /main page
-* When user click Submit button…
-  * If essential inputs are not empty and every inputs meet the conditions…
-    * Upload new review
-    * Go to /main page
-  * Else…
-    * Alert the problem(‘food image should be uploaded’, ‘some mandatory inputs are empty’, etc.)
-    * Stay in /main/upload page
-
-#### 6. ~~Review page(/main/:id) (#11)~~
-* User can read review in detail
-* Detailed information of review is shown
-* When user click Back button…
-  * Go to /main page
-* When user click Get Recommendation button…
-  * Go to /recommendation page
-  * Relevant information is passed to recommendation page
-
-#### 7. Recommendation page (/recommendation) (#12)
-* When user click Back button…
-  * Go to /main/:id page (#12-1)
-  * User is moved to previous recommendation page (#12-1 ~ #12-4)
-* When user click Next button…
-  * User is moved to next recommendation page (#12-1 ~ #12-3)
-* Recommendation on selected food (#12-1)
-  * User can see list of recommended restaurant for specific food
-  * Rating accounted for the recommendation is shown along with restaurants’ names
-  * When user click restaurant name…
-     * New window about the selected restaurant is shown using Kakaomap API
-* Recommendation on Keywords (#12-2)
-  * User can see list of recommended food based on keywords of the review
-  * When user click Get Recommendation…
-     * User will be moved to restaurant recommendation page (#12-1) for the corresponding food
-* Recommendation for You (#12-3)
-  * User can see list of recommended food based on your reviews
-  * When user click Get Recommendation…
-     * User will be moved to restaurant recommendation page (#12-1) for the corresponding food
-* Recommendation based on friends (#12-4)
-  * User can see list of recommended food based on friends’ reviews
-  * When user click Get Recommendation…
-     * User will be moved to restaurant recommendation page (#12-1) for the corresponding food
-
-#### 8. Friend’s review page(/profile/:id) (#14)
-* User can see friend’s reviews in most recent order
-* Review list works like main page
-* Home button is shown instead of Logout button.
-* When user click Home button…
-  * Go to /main page
 ***
 ## Controller
 <p align="center">
